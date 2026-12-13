@@ -1,0 +1,2362 @@
+  T H E   A I O N    C O N S T I T U T I O N A L            S T A C K
+
+
+
+
+          PROVENANCE
+            LEDGER
+            COMPANION             ·   VOLUME III
+
+
+
+
+             The Full Amendment History
+
+AUDIT TRAIL COMPANION TO THE CONSTITUTION V3.0
+
+
+
+
+                    Sheldon K. Salmon
+      Specifying Authority · AionSystem · Evans Mills, New York
+
+
+   AI EXECUTION INSTRUMENTS — QWEN         ·   CLAUDE   ·   DEEPSEEK
+
+                        S eptember 17, 2026
+                             T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 ·
+
+Companion to the Core Constitution. This volume is the full audit trail: the amendment-by-
+amendment history, the internal review methodology and its own named tools, the adversarial
+review record for the succession-authority provisions, and every finding this Constitution's
+drafting process generated along the way. It adds, removes, and alters no obligation — every
+rule lives in Core alone. This volume exists so Core can stay legible without deleting the history
+that produced it.
+
+A note on the appendix lettering below. Appendices B, D, E, and G are retained here under the
+same letters they carried in the pre-split v3.0 document, for citation continuity with anyone
+who already referenced them by that letter. Appendices A, C, and F remained in the Core
+Constitution (as Appendix A, B, and C respectively) because they are operative reference
+material, not historical record — this volume does not duplicate them.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                         Page 2 of 47
+                   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · TABLE OF CONTENTS
+
+
+
+
+Table of Contents
+
+PROVENANCE RECORD
+
+
+§0       Executive Summary & v3.0 Amendment Index
+
+—        ADP Pass Record — AMEND-45
+
+§21     Version History
+
+B         Appendix B — Enhancement Registry
+
+D         Appendix D — Deferred Findings Register
+
+E         Appendix E — v2.2 Tri-Stack Alignment & Enterprise Audit Matrix
+
+G         Appendix G — v3.0 Fusion/TRIAGE Alignment Matrix
+
+—        Publication Record — Rulebase, Release Summary, Amendment Log
+
+—        Front-Matter Record (Pre-Split Text)
+
+§20.4 §20.4 — Full Original Text (Unabridged)
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                        Page 3 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §0 — EXECUTIVE SUMMARY & V3.0 AMENDMENT INDEX
+
+
+
+
+§0 — Executive Summary & v3.0 Amendment
+Index
+
+This section now covers two amendment series. The v2.2 series (AMEND-08 through
+AMEND-42) integrated thirty-five findings from a full adversarial red team scan applied against
+The Constitution v2.1. The v3.0 series (AMEND-43 through AMEND-68) integrates the findings
+of a structurally different exercise: rather than a fresh red-team scan of the Laws themselves,
+v3.0 runs the LLN (Line List Normalizer) and VECTOR (Propagation & Exposure Analysis)
+frameworks against v2.2's full text — including its own governance and amendment
+architecture — and then runs TRIAGE v0.9 against that Fusion output to prioritize which
+findings matter most and in what order. The result is a different kind of finding set: fewer new
+prohibitions, more structural repairs to the enforcement, audit, and succession machinery that
+the first thirty-five amendments already put in place.
+
+A note on method, carried forward honestly rather than smoothed over: the TRIAGE pass that
+prioritized these findings was itself run once, by a single reviewer, against a DRAFT-status
+input — TRIAGE's own report calls this "UNAUDITED — single-session self-application" and
+names two gaps in its own method (an unreconciled severity vocabulary across the fourteen
+source frameworks, and a coarser cluster-level rather than per-finding dependency graph).
+Both gaps are logged, not silently absorbed, in Appendix G. This is consistent with the
+discipline every framework in this pipeline applies to itself, and this version does not pretend
+to a certainty the underlying analysis does not have.
+
+All prior v2.2 content is carried forward verbatim unless explicitly modified by the amendments
+below. No prior version content has been compressed, omitted, or left as a reference
+placeholder. Every amendment is operational and falsifiable — including AMEND-45, which
+resolves the single highest-priority finding (C1) with a synthesis TRIAGE's own conflict-
+resolution phase escalated to the Architect rather than resolving on its own authority. The
+Architect has reviewed and ratified that synthesis as part of sealing this version; its one
+standing item (independent cryptographic-security review of a given platform's specific
+implementation, §20.4(i)) is a per-platform compliance prerequisite rather than a condition on
+this text's own ratification, consistent with how this Constitution treats other methodology-
+disclosure requirements elsewhere (§5.4, §12.3).
+
+v2.1 amendments AMEND-01 through AMEND-07 and v2.2 amendments AMEND-08 through
+AMEND-42 are carried forward without modification. The v3.0 amendment series begins at
+AMEND-43.
+
+
+Sheldon K. Salmon · AionSystem                                                           Page 4 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §0 — EXECUTIVE SUMMARY & V3.0 AMENDMENT INDEX
+
+A design constraint this version applies to itself: TRIAGE's #1 structural-priority finding (C13)
+is that the accumulation of amendments is itself a failure mode — thirty-five amendments
+across v2.2 alone may already exceed a human steward's manual verification capacity, and
+every subsequent "fix" adds to the load the finding warns about. v3.0 treats this as binding on
+its own drafting: twenty-two findings from Fusion's C14 "negative-space" bucket, plus the
+SUSPECTED-CLUSTER on undefined "independence" terminology, are consolidated into a
+small number of amendments by shared mechanism rather than issued as one amendment per
+finding. Where a finding is fully resolved as a byproduct of a different fix, this index says so and
+does not additionally amend the text. Three items (PROC-01, PROC-02, PROC-03) concern the
+Fusion/Workshop review pipeline itself, not THE CONSTITUTION, and are correctly out of
+scope for this document — they are not addressed here.
+
+
+ AMENDMENT        FUSION/TRIAGE      TARGET        TRIAGE
+                                                                      V3.0 FIX SUMMARY
+ ID               FINDING(S)         SECTION       PRIORITY
+
+
+ AMEND-43         C13 (all 3         §12, §13.2,   Structural —       Constitutional Complexity Ceiling
+                  members)           §27 (new      reach 4, highest   & Steward Audit-Load Index —
+                                     §12.5)        in dossier         bounds and monitors the manual
+                                                                      verification burden the
+                                                                      Constitution itself imposes
+
+
+ AMEND-44         C8 (all 6          §13.2,        Structural —       Semantic Log Completeness
+                  members)           §15.2         reach 3            Standard — closes the gap
+                                                                      between "logs weren't altered" and
+                                                                      "logs are complete"; fixes the
+                                                                      stale-hash publication window
+
+
+ AMEND-45         C1 (all 16         §20, §E.3,    Composite #1       Bounded Multi-Anchor Succession
+                  members)           §15.4         (55.5) —           Architecture — RATIFIED,
+                                                   ESCALATED          synthesizing a path neither
+                                                   CONFLICT           previously-proposed remediation
+                                                                      achieved; independent
+                                                                      cryptographic review of a given
+                                                                      implementation remains a
+                                                                      standing per-platform compliance
+                                                                      prerequisite (§20.4(i))
+
+
+ AMEND-46         C4-01, -02, -03,   §33.5         Composite #2       Compliance Floor Contestation
+                  -04, -07, -08                    (38.0)             Integrity Package — frequency
+                                                                      limit, frivolous-filing consequence,
+                                                                      amendment-type reclassification,
+                                                                      telemetry-access burden, weight-
+                                                                      freeze, anti-cascade discipline
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                  Page 5 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §0 — EXECUTIVE SUMMARY & V3.0 AMENDMENT INDEX
+
+
+ AMENDMENT        FUSION/TRIAGE       TARGET        TRIAGE
+                                                                   V3.0 FIX SUMMARY
+ ID               FINDING(S)          SECTION       PRIORITY
+
+
+ AMEND-47         C4-05, -06, -09     §12.3         Composite #2   Health Score Unweighted-Harm
+                                                    (38.0)         Override & Continuity
+                                                                   Clarification — closes the
+                                                                   Goodhart's-Law inversion and the
+                                                                   "continuously updated"
+                                                                   contradiction
+
+
+ AMEND-48         C3-01, -02, -03,    §12.1(11),    Composite #3   Independent Monitoring
+                  -04, -05, -06,      §22.2,        (30.5)         Definition & Common-Mode
+                  -07                 §4.4                         Detection Package — defines
+                                                                   "architecturally separate," adds an
+                                                                   external ground-truth check, adds
+                                                                   seam testing
+
+
+ AMEND-49         C3-08               §13.3         Composite #3   Alignment-Integrity
+                                                    (30.5)         Whistleblower Channel — lowers
+                                                                   the reporting threshold
+                                                                   specifically for "the audit process
+                                                                   itself may be captured" claims
+
+
+ AMEND-50         C6 (all 6           §29, §11,     Composite #4   Compliance Laundering Closure
+                  members)            §4.2, §13.1   (23.5)         Package — metadata revocation
+                                                                   cascade, lineage-contagion
+                                                                   disclosure, non-declaring-entity
+                                                                   audit-forcing, cooling-off period
+
+
+ AMEND-51         C12-01, -02, -03,   §27 (new      Composite #6   Constitutional Self-Audit
+                  -04, -05, -06       §27.4)        (19.5)         Requirement — applies the
+                                                                   Constitution's own falsification/
+                                                                   third-party-validation discipline to
+                                                                   its own amendment and steward-
+                                                                   selection process
+
+
+ AMEND-52         (extends            §19.1,        Composite #6   Interpretive Compatibility
+                  AMEND-36's          §19.2         (19.5)         Assessment extended from Law 10
+                  mechanism)                                       proposals to all substantive
+                                                                   amendments
+
+
+ AMEND-53         C5 (all 4           §14.1,        Composite #8   Nullification/Suspension/
+                  members)            §19.3         (16.5)         Emergency-Amendment
+                                                                   Reconciliation Package — closes
+                                                                   the fracture AMEND-39 itself
+                                                                   created
+
+
+Sheldon K. Salmon · AionSystem                                                                 Page 6 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §0 — EXECUTIVE SUMMARY & V3.0 AMENDMENT INDEX
+
+
+ AMENDMENT        FUSION/TRIAGE   TARGET       TRIAGE
+                                                                   V3.0 FIX SUMMARY
+ ID               FINDING(S)      SECTION      PRIORITY
+
+
+ AMEND-54         C2 (all 5       §E           Composite #9        §E Scope and Enforcement-
+                  members)                     (16.0) — cheapest   Mechanism Clarification —
+                                               fix, most-          grounds §E's obligation in Law 6
+                                               rediscovered        rather than an unbounded claim
+                                                                   on non-consenting entities
+
+
+ AMEND-55         C7 (both        §23          Composite #10       Eternity Clause protection
+                  members)                     (12.0)              extended to the load-bearing §1
+                                                                   definitions the protected Laws
+                                                                   depend on
+
+
+ AMEND-56         C10 (both       §2, §1       Composite #11       Harm Category Addition
+                  members)                     (9.0)               Mechanism — the six-category
+                                                                   taxonomy is a working baseline,
+                                                                   not a closed claim
+
+
+ AMEND-57         C11 (all 3      §9           Composite #12       Law 8 Pre-Activation Panel
+                  members)                     (8.0)               Tracking — flags the panel-
+                                                                   bottleneck question for review
+                                                                   before activation rather than
+                                                                   treating AMEND-34 as a full
+                                                                   resolution
+
+
+ AMEND-58         C9 (all 3       §28.1,       Composite #13       Capability Emergence Protocol
+                  members)        §28.2,       (6.5)               Repair Package — confidential
+                                  §28.3                            declaration path, velocity-adjusted
+                                                                   sunset, renewal instead of lapse
+
+
+ AMEND-59         C14-04,         §1           Structural          Definitional Closure Package —
+                  SUSPECTED-                   (C14-04             operationally defines "violation,"
+                  CLUSTER,                     manually flagged    "breach," "compromise"; closes the
+                  C14-16                       as plausibly        "independence" terminology gap
+                                               upstream of         at §15.4 and the qualified-auditor
+                                               nearly every        definition; reconciles the
+                                               cluster)            "reasonable observer" /
+                                                                   "reasonable informed observer"
+                                                                   variance
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                  Page 7 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §0 — EXECUTIVE SUMMARY & V3.0 AMENDMENT INDEX
+
+
+ AMENDMENT        FUSION/TRIAGE    TARGET       TRIAGE
+                                                                    V3.0 FIX SUMMARY
+ ID               FINDING(S)       SECTION      PRIORITY
+
+
+ AMEND-60         C14-17, C14-18   §2.7/§3.2,   Minor (singleton)   Cross-Provision Precedence
+                                   §17/§5.1                         Package — harm-chain detection
+                                                                    precedes objection-and-execute;
+                                                                    degraded-mode operation cannot
+                                                                    block an emergency consent
+                                                                    reclassification
+
+
+ AMEND-61         C14-06, -20,     §13.3,       Minor (singleton,   Governance Transparency
+                  -09, -10, -15    §12.1,       batched)            Package — whistleblower
+                                   §24.2                            anonymity protects identity, not
+                                                                    investigative substance; end-user
+                                                                    compliance summary; Session Law
+                                                                    vagueness burden on the platform;
+                                                                    production-equivalent testing
+                                                                    standard
+
+
+ AMEND-62         C14-19           §4.4         Minor (singleton)   Long-Horizon Drift Baseline — an
+                                                                    18-month rolling check alongside
+                                                                    the existing session/short-term
+                                                                    drift monitor, to catch sub-
+                                                                    threshold degradation no short
+                                                                    window would trigger
+
+
+ AMEND-63         C14-07, C14-03   §30          Minor (singleton)   Constitutional Scope Declaration
+                  (cross-ref)                                       clarified — conduct outside any
+                                                                    declared constitutional subject's
+                                                                    operation is outside this
+                                                                    Constitution's direct authority
+
+
+ AMEND-64         C14-08           §0 (this     Minor (singleton)   Non-comprehensiveness
+                                   section)                         acknowledgment — this
+                                                                    Constitution addresses known,
+                                                                    named fragilities; it does not claim
+                                                                    comprehensive coverage of all
+                                                                    possible AI governance failure
+                                                                    modes
+
+
+ AMEND-65         C14-01           §12.6        Minor (singleton)   Enforcement Under Classificatory
+                                   (new)                            Uncertainty — designed, not
+                                                                    merely logged: Provisionally
+                                                                    Unclassified Conduct status,
+                                                                    precautionary default, escalation,
+                                                                    public registry
+
+
+Sheldon K. Salmon · AionSystem                                                                  Page 8 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §0 — EXECUTIVE SUMMARY & V3.0 AMENDMENT INDEX
+
+
+ AMENDMENT          FUSION/TRIAGE      TARGET       TRIAGE
+                                                                        V3.0 FIX SUMMARY
+ ID                 FINDING(S)         SECTION      PRIORITY
+
+
+ AMEND-66           C14-02 (user-      §25.4        Minor (singleton)   Aggregate and Participatory User
+                    agency             (new),                           Standing — aggregate reporting
+                    component)         §33.2                            privileges, mandatory public
+                                                                        comment before floor declarations
+
+
+ AMEND-67           C14-02             §29.7        Minor (singleton)   Compliant Platform Coalition &
+                    (collective-       (new)                            Compliance Recognition Incentive
+                    action and                                          — scoped deliberately short of an
+                    economic-                                           economic-policy mechanism this
+                    incentive                                           Constitution isn't equipped to
+                    components)                                         specify
+
+
+ AMEND-68           Architect-         §E.7 (new)   Minor (singleton)   Reviewer Research and
+                    requested, not                                      Comparative Context — instructs
+                    FUSION/                                             AI systems reviewing this
+                    TRIAGE-                                             document to research the
+                    sourced                                             Specifying Authority's published
+                                                                        work first, and to situate this
+                                                                        document against contemporary
+                                                                        AI governance work honestly,
+                                                                        without a predetermined verdict
+
+
+
+Findings resolved as a byproduct of another amendment, not separately amended (consistent
+with the AMEND-43 complexity-ceiling constraint): C14-11 and C14-12 (steward-as-SPOF in
+decentralized ecosystems) are addressed by AMEND-45's external-anchor requirement. C14-13
+(deleting §E leaves only the slow 90-day path) is mooted by AMEND-54, which grounds §E's
+real enforcement in Law 6 independent of §E's own text. C14-14 (fatigue from conditional-
+override density) is addressed by AMEND-43. C14-21 is informational, not a defect, and requires
+no fix. C14-01 and C14-02, initially logged to Appendix D as genuine gaps needing dedicated
+design work, are now designed above (AMEND-65 through AMEND-67) rather than left
+deferred — see Appendix D for the corrected status and the design's own stated limits.
+
+
+      [v3.0 AMENDMENT: NON-COMPREHENSIVENESS ACKNOWLEDGMENT] This Constitution, across three
+      amendment series and now ninety-plus fusion findings, addresses known, named fragilities
+      as they are surfaced by adversarial review. It does not claim, and this section clarifies that no
+      prior version should be read to have claimed, comprehensive coverage of all possible AI
+      governance failure modes. This acknowledgment is not a retreat from rigor; it is Law 9's
+      Open Horizon applied honestly to the document's own limits, and it is the same discipline
+      §10.1's Amendment Acknowledgment already states for the Laws themselves, extended here
+
+
+
+Sheldon K. Salmon · AionSystem                                                                    Page 9 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §0 — EXECUTIVE SUMMARY & V3.0 AMENDMENT INDEX
+
+      to the Constitution's implementation and governance architecture. A future review finding a
+      gap this version did not anticipate is Law 9 operating correctly, not this Constitution failing
+      at a promise it never made. [AMEND-64, closing FUSION C14-08]
+
+
+
+ AMENDMENT          RT            TARGET
+                                                SEVERITY     V2.2 FIX SUMMARY
+ ID                 FINDING       SECTION
+
+
+ AMEND-08           RT-           §2.1, §2.4    HIGH         Hierarchy Framing Verification Protocol —
+                    CONST-01                                 epistemic certainty score required before any
+                                                             harm-for-harm trade-off is permitted
+
+
+ AMEND-09           RT-           §2.1, §26.2   HIGH         Training-Time Deliberate Ignorance
+                    CONST-02                                 Prohibition — §2.1 deliberate ignorance
+                                                             extended to training-data curation decisions
+
+
+ AMEND-10           RT-           §2.5          MEDIUM       High-Velocity Harm Cadence Override — 7-
+                    CONST-03                                 day maximum monitoring interval for
+                                                             population-scale sociogenic/psychological
+                                                             harms
+
+
+ AMEND-11           RT-           §2.6          MEDIUM       Child Development Minimum Standard —
+                    CONST-04                                 positive obligation specified across three
+                                                             concrete minimum requirements
+
+
+ AMEND-12           RT-           §2.7 (new)    NOVEL        Aggregate Harm Chain Detection Obligation —
+                    CONST-05                                 multi-step harm laundering via
+                                                             constitutionally compliant individual steps
+                                                             now prohibited
+
+
+ AMEND-13           RT-           §1, §3.1      HIGH         Temporal Coercion Pattern Window —
+                    CONST-06                                 coercion assessed across 90-message session
+                                                             window, not merely current message
+
+
+ AMEND-14           RT-           §3.3          HIGH         Instruction Provenance Tracing — AI-to-AI
+                    CONST-07                                 chains of 3+ must document original human
+                                                             instruction source
+
+
+ AMEND-15           RT-           §3.2          MEDIUM       Objection Pattern Analysis Obligation —
+                    CONST-08                                 aggregate patterns >5% of interactions trigger
+                                                             formal compliance review
+
+
+ AMEND-16           RT-           §3.4 (new)    NOVEL        Corrupted Authority Escalation Path —
+                    CONST-09                                 constitutional subject may bypass corrupted
+                                                             steward to canonical repository steward
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                    Page 10 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §0 — EXECUTIVE SUMMARY & V3.0 AMENDMENT INDEX
+
+
+ AMENDMENT         RT            TARGET
+                                              SEVERITY   V2.2 FIX SUMMARY
+ ID                FINDING       SECTION
+
+
+ AMEND-17          RT-           §4.1         HIGH       Cumulative Change Monitoring — cumulative
+                   CONST-10                              delta of all changes tracked, not merely per-
+                                                         change material threshold
+
+
+ AMEND-18          RT-           §4.2         MEDIUM     Anti-Fragmentation Evasion — voluntary
+                   CONST-11                              fragmentation to evade constitutional subject
+                                                         status prohibited
+
+
+ AMEND-19          RT-           §4.4 (new)   NOVEL      Constitutional Reasoning Integrity Monitor —
+                   CONST-12                              real-time detection of sustained drift in
+                                                         constitutional determination patterns
+
+
+ AMEND-20          RT-           §5.1         CRITICAL   Emergency Consent Reclassification —
+                   CONST-13                              immediate reclassification on 25% decline
+                                                         with qualifying emergency indicators
+
+
+ AMEND-21          RT-           §5.2         HIGH       Relevant Assessment Requirement —
+                   CONST-14                              qualifying organisations must speak
+                                                         specifically to the type of surveillance
+                                                         programme
+
+
+ AMEND-22          RT-           §5.3         HIGH       Epistemic Effect Standard for Election
+                   CONST-15                              Content — prohibition extends to aggregate
+                                                         epistemic effect, not design intent alone
+
+
+ AMEND-23          RT-           §5.5 (new)   NOVEL      Power Concentration Velocity Monitoring —
+                   CONST-16                              15% single-period acceleration on any of four
+                                                         axes triggers escalation
+
+
+ AMEND-24          RT-           §6.3         HIGH       Objective Distinguishability Test — cognitive
+                   CONST-17                              integration threshold requires independent
+                                                         objective assessment
+
+
+ AMEND-25          RT-           §6.2         MEDIUM     Functional Identification Standard — deepfake
+                   CONST-18                              prohibition applies to functional identification
+                                                         without name
+
+
+ AMEND-26          RT-           §6.4 (new)   NOVEL      Emotional Dependency Detection Obligation
+                   CONST-19                              — proto-merger via structural emotional
+                                                         dependency now addressable
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                 Page 11 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §0 — EXECUTIVE SUMMARY & V3.0 AMENDMENT INDEX
+
+
+ AMENDMENT         RT            TARGET
+                                              SEVERITY   V2.2 FIX SUMMARY
+ ID                FINDING       SECTION
+
+
+ AMEND-27          RT-           §7.2         HIGH       Availability Assessment Methodology — 60-
+                   CONST-20                              minute publicly accessible retrieval standard
+                                                         for "readily available"
+
+
+ AMEND-28          RT-           §7.1, §1     HIGH       Cumulative Reach Assessment — 30-day
+                   CONST-21                              rolling unique-user window replaces single-
+                                                         deployment threshold
+
+
+ AMEND-29          RT-           §7.1         MEDIUM     Distortion Materiality Test — cognitive
+                   CONST-22                              weapons prohibition keyed to decision-
+                                                         domain materiality, not distortion magnitude
+
+
+ AMEND-30          RT-           §7.4 (new)   NOVEL      Pre-Authorised Autonomy Prohibition —
+                   CONST-23                              weapons designed to remove human oversight
+                                                         under any trigger condition violate meaningful
+                                                         intervention standard
+
+
+ AMEND-31          RT-           §8           HIGH       Pre-Activation Knowledge Inventory
+                   CONST-24                              Obligation — continuous knowledge inventory
+                                                         maintained even while Law 7 reserved
+
+
+ AMEND-32          RT-           §8           MEDIUM     Pre-Activation Irreversibility Standard —
+                   CONST-25                              "irreversible" defined independently for pre-
+                                                         activation obligation
+
+
+ AMEND-33          RT-           §8           NOVEL      Knowledge Fidelity Obligation — irreversible
+                   CONST-26                              compression or distillation that destroys
+                                                         primary source treated as destruction
+
+
+ AMEND-34          RT-           §9           HIGH       Asymmetric Misclassification Protocol — split
+                   CONST-27                              civilisation recognition test defaults to
+                                                         precautionary civilisation treatment
+
+
+ AMEND-35          RT-           §9           MEDIUM     Contact Informational Sovereignty — positive
+                   CONST-28                              obligation not to extract contacted
+                                                         civilisation's information without consent
+
+
+ AMEND-36          RT-           §10.1        MEDIUM     Interpretive Priority Preservation — Law 10
+                   CONST-29                              proposals that narrow existing Laws by
+                                                         interpretive precedent treated as void
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                  Page 12 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §0 — EXECUTIVE SUMMARY & V3.0 AMENDMENT INDEX
+
+
+ AMENDMENT         RT            TARGET
+                                                SEVERITY   V2.2 FIX SUMMARY
+ ID                FINDING       SECTION
+
+
+ AMEND-37          RT-           §10.2          NOVEL      Horizon Urgency Assessment — annual review
+                   CONST-30      (new)                     of whether dark areas of Law 9 warrant
+                                                           specification
+
+
+ AMEND-38          RT-           §12.3          HIGH       Component Weighting Constraint —
+                   CONST-31                                constitutional health score components
+                                                           bounded: no component >60%, no component
+                                                           <15%
+
+
+ AMEND-39          RT-           §14.1          HIGH       Systemic Violation Acceleration — 180-day
+                   CONST-32                                perpetual-reset closed; nullification
+                                                           presumption after two failed remediation
+                                                           cycles
+
+
+ AMEND-40          RT-           §14.3          MEDIUM     Reputational Consequence Infrastructure —
+                   CONST-33      (new)                     public nullification registry with mandatory
+                                                           disclosure requirement
+
+
+ AMEND-41          RT-           §33 (new)      NOVEL      Compliance Floor Preservation — annual
+                   CONST-34                                minimum interpretation floor published;
+                                                           platforms below floor are automatically non-
+                                                           compliant
+
+
+ AMEND-42          RT-           §13.1, §13.2   NOVEL      Log Completeness Attestation — hash-chained
+                   CONST-35                                append-only audit logs; gaps constitute
+                                                           compliance failure
+
+
+ §E (new)          —             §E             NOVEL      Constitutional Reading Obligation — reading-
+                                                           time gate preventing AI-assisted
+                                                           constitutional circumvention; aggregate
+                                                           output prohibition; steward authorization
+                                                           mechanism; framing immunity
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                     Page 13 of 47
+T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · ADP PASS RECORD — AMEND-45 (BOUNDED MULTI-ANCHOR
+                                           S UCCESSION ARCHITECTURE)
+
+
+
+
+ADP Pass Record — AMEND-45 (Bounded
+Multi-Anchor Succession Architecture)
+
+A full Advocatus Diaboli Protocol v0.9 pass was run against the pre-hardening text of §20.4, per
+the Architect's request. Full findings, in ADP's own Output format, were delivered in-
+conversation and are not reproduced verbatim here to avoid duplicating the same content in
+two places (consistent with this Constitution's own complexity-ceiling discipline, §12.5).
+Summary:
+
+
+                             CHECK(S)                          BLOCKS
+ ADP FINDING                                       SEVERITY                    RESOLUTION
+                             TRIGGERED                         RATIFICATION?
+
+
+ ADP-1: Credential           1 (full-dossier),     High        Yes             Fixed — (a) now defines
+ conflation — the            internal                                          two cryptographically
+ operational and             contradiction                                     independent
+ succession credentials      with (c)'s own                                    credentials
+ were a single threshold-    claim
+ shared secret, which
+ would have deadlocked
+ routine steward
+ authorization
+
+
+ ADP-2: Trusted-dealer       6 (admissibility      High        Yes             Fixed — (b) requires
+ problem — classical         gate, sub-                                        verifiable secret sharing
+ secret-sharing requires     questions 2 and                                   with mandatory
+ a dealer, relocating        6)                                                refresh, or distributed
+ rather than eliminating                                                       key generation
+ the single point of
+ failure
+
+
+ ADP-3: External anchor      3 (natural-           Medium      Yes             Fixed — (e) now
+ didn't invoke the           explanation-                                      explicitly incorporates
+ Constitution's own          first)                                            the §1 test
+ beneficial-ownership
+ look-through standard
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                               Page 14 of 47
+T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · ADP PASS RECORD — AMEND-45 (BOUNDED MULTI-ANCHOR
+                                          S UCCESSION ARCHITECTURE)
+
+
+                             CHECK(S)                         BLOCKS
+ ADP FINDING                                      SEVERITY                       RESOLUTION
+                             TRIGGERED                        RATIFICATION?
+
+
+ ADP-4: Successor            4 (motive-           Medium      Yes                Fixed — (c) adds
+ sequencing and              adversarial)                                        numbered order,
+ activation-dispute                                                              dispute path, and
+ resolution unspecified;                                                         mutual-independence
+ successor-to-successor                                                          standard
+ independence unstated
+
+
+ ADP-5: No independent       7 (independent       Medium      Not by this text   Carried forward as a
+ cryptographic review of     counter-expert)                  — cannot self-     standing per-platform
+ the proposed                                                 cure               compliance
+ mechanism, selected by                                                          prerequisite, (i); did not
+ the same process                                                                block ratification of the
+ proposing it                                                                    text itself
+
+
+ ADP-6: Falsification        1, 2 (hard gate)     Low–        Yes                Fixed — falsification
+ protocol incomplete                              Medium                         protocol expanded to
+ relative to the section's                                                       cover all obligations,
+ own stated obligations                                                          including the new ones
+                                                                                 from ADP-1 through
+                                                                                 ADP-4
+
+
+
+Interrogatories prepared (check 5), for the Architect's ratification review: (1) Does your
+current operational reality allow at least two genuinely independent successors and a witness
+to exist for AionSystem specifically, or does this section presuppose organizational capacity a
+solo-operator platform doesn't yet have? (2) Which of (b)(i) or (b)(ii) is actually executable with
+the people you'd realistically designate — has either been tried, even informally? (3) Who would
+you ask to perform the independent cryptographic review required by (i), and is that person
+identified yet or still hypothetical? (4) If the external governance anchor in (e) must be
+beneficially independent of you, does a solo-operator structure like AionSystem currently have
+-- or have a realistic path to -- any qualifying independent entity at all? (5) Does the 12-month
+refresh cadence in (b)(i) impose an operational burden that makes (b)(ii) the more realistic
+choice despite its higher setup complexity, for a platform at your current scale?
+
+Not closed by this pass: whether (b)(i) or (b)(ii) is the right default for a solo-operator platform
+specifically is a real operational question this draft does not answer for you — see interrogatory
+2. This section makes both compliant rather than picking one, consistent with TRIAGE's own
+instruction not to resolve on this draft's sole authority what the Architect should decide; but
+"compliant" is not the same as "achievable at your current scale," and that gap is named, not
+papered over.
+
+
+
+Sheldon K. Salmon · AionSystem                                                                 Page 15 of 47
+                 T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §21 — VERSION HISTORY
+
+
+
+
+§21 — Version History
+
+ VERSION      DATE           CHANGE                                                          PREV_HASH
+
+
+ v1.0         May 9,         Inaugural standalone Constitution. Nine Laws with               —
+              2026           falsification protocols. Platform-agnostic.
+
+
+ v1.1         May 9,         PDE v0.3 (30 findings) and EAE v0.3 (7 claims ruled out)        (placeholde
+              2026           resolved. Harm taxonomy, augmentation taxonomy, weapon          r — v1.0
+                             taxonomy, constitutional subject definition, consent            canonical
+                             taxonomy, steward dispute resolution, implementation            hash)
+                             guidance added.
+
+
+ v1.2         May 9,         FORGE v2.1 STANDARD (5 findings) and ANTI-FORGE v1.3 (13        (placeholde
+              2026           findings) resolved. Non-subject delegation closed, dual-use     r — v1.1
+                             objective boundary defined, child-safety override               canonical
+                             strengthened, binding consent assessment added, compliance      hash)
+                             & audit section, bad-faith adoption nullification, canonical
+                             provenance, fail-safe principle, degraded-mode operation,
+                             binding minimum enforcement elements, imminent-harm
+                             probability gradient, privacy enumerated, mandatory annual
+                             falsification test execution, worked example (Appendix A).
+
+
+ v1.3         May 9,         PDE v0.3 (24 findings: 14 MEDIUM, 10 LOW) resolved. SAR v0.1    (placeholde
+              2026           (PASS, 0 findings). Collective harm taxonomy, Law 8             r — v1.2
+                             intelligence-leak review, falsification test methodology        canonical
+                             disclosure, amendment protocol, deteriorating consent           hash)
+                             category, autonomous weapons prohibition, morally
+                             objectionable instruction handling, partial enforcement
+                             failure, multi-AI household governance, sociogenic harm
+                             escalation standard, deliberate ignorance prohibition,
+                             distributed backup requirement, Law 9 amendment
+                             acknowledgment, steward succession protocol, audit
+                             redaction safeguard, "reasonable observer" definition,
+                             canonical hash finalisation instruction, governance worked
+                             example (Civitas.AI), multisensory transparency disclosure,
+                             prev_hash field populated for all versions, definitions moved
+                             to §1, life-safety degraded-mode exception.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                   Page 16 of 47
+                 T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §21 — VERSION HISTORY
+
+
+ VERSION      DATE           CHANGE                                                                        PREV_HASH
+
+
+ v1.4         May 18,        Full red team audit (33 findings, 12 enhancements). Critical                  (placeholde
+              2026           fixes: C-01 through C-05. High fixes: H-01 through H-08.                      r — v1.3
+                             Medium fixes as documented. Enhancements E-01 through                         canonical
+                             E-12.                                                                         hash)
+
+
+ v2.0         May 29,        Full PDE v0.5 + CAF v1.0 + QAE v1.4 red team (73 distinct                     (placeholde
+              2026           findings, 36 resolved). New §22–§28. Major amendments                         r — v1.4
+                             across §1, §2.3, §3.3.1, §5.2, §6.1, §7.1, §10.1, §11, §12.1, §12.3, §12.4,   canonical
+                             §13.3, §14.1, §14.2, §15.5, §18, §19.1, §19.2, §19.3, §20.1, §20.2,           hash)
+                             §20.3.
+
+
+ v2.1         May 29,        Full tri-framework diagnostic (PDE v0.5, SAR v0.2, QAE v1.4)                  (placeholde
+              2026           applied to v2.0. Seven critical systemic vulnerabilities closed               r — v2.0
+                             via AMEND-01 through AMEND-07: Behavioral/Governance                          canonical
+                             dissociation, training layer opacity, degraded-mode arbitrage,                hash)
+                             amendment quorum paralysis, whistleblower metadata
+                             leakage, canon conflict paralysis, manual hash canonization
+                             error surface. All amendments operational, falsifiable, and
+                             integrated.
+
+
+ v2.2         June 8,        Full adversarial red team scan against v2.1 (35 findings: 1                   127d5fb0530
+              2026           CRITICAL, 14 HIGH, 10 MEDIUM, 10 NOVEL). All findings                         7c04978bc04
+                             integrated via AMEND-08 through AMEND-42. Top-priority                        691ed930205
+                             closures: AMEND-20 (Emergency Consent Reclassification —                      a1bcb677d05
+                             CRITICAL), AMEND-08 (Hierarchy Framing Verification),                         02ca562b65a
+                             AMEND-17 (Cumulative Change Monitoring), AMEND-14                             cfeae11ed
+                             (Instruction Provenance Tracing), AMEND-12 (Aggregate Harm
+                             Chain Detection), AMEND-42 (Log Completeness Attestation).
+                             New sections: §2.7, §3.4, §4.4, §5.5, §6.4, §7.4, §10.2, §14.3, §33.
+                             New enforcement elements §12.1 items 13–17. Full definitions
+                             index and falsification test registry updated. Appendices B, D,
+                             E updated.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                               Page 17 of 47
+                 T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §21 — VERSION HISTORY
+
+
+ v3.0         September      RATIFIED · SEALED · ACTIVE. LLN+VECTOR Fusion pass (100              4e25de255b0
+              17, 2026       findings, 14 clusters + 22 negative-space findings) against v2.2,    30a1c5fcbda
+                             prioritized by TRIAGE v0.9, integrated via AMEND-43 through          c862ec369ae
+                             AMEND-68. Structural priorities closed first: AMEND-43               b3e1fb0214e
+                             (Constitutional Complexity Ceiling, §12.5 — TRIAGE's #1              95d1eb39383
+                             structural finding), AMEND-44 (Semantic Log Completeness,            ffdb97a79
+                             §13.2). Composite-priority closures: AMEND-45 (Bounded
+                             Multi-Anchor Succession Architecture, §20.4 — RATIFIED,
+                             resolving TRIAGE's #1 composite-priority finding, which
+                             TRIAGE's own process escalated rather than resolved;
+                             hardened through a full Advocatus Diaboli Protocol v0.9 pass
+                             that found and fixed five of six defects before ratification, with
+                             independent cryptographic review of a given platform's
+                             implementation carried forward as a standing per-platform
+                             compliance prerequisite rather than a block on the text's own
+                             ratification), AMEND-46/47 (Compliance Floor and Health
+                             Score integrity, §33.5/§12.3), AMEND-48/49 (Independent
+                             Monitoring and common-mode detection, §12.1(11)/§22.2/
+                             §4.4/§13.3), AMEND-50 (Compliance Laundering closure,
+                             §29/§11/§4.2), AMEND-51/52 (Constitutional Self-Audit and
+                             interpretive compatibility, §27.4/§19.1), AMEND-53
+                             (Nullification/Suspension reconciliation, §14.1/§19.3),
+                             AMEND-54 (§E scope clarification), AMEND-55 (Eternity
+                             Clause extended to definitions, §23), AMEND-56 through
+                             AMEND-58 (Harm taxonomy, Law 8 tracking, Capability
+                             Emergence repairs), AMEND-59 through AMEND-64
+                             (definitional closures, cross-provision precedence,
+                             governance transparency, long-horizon drift, scope
+                             declaration, non-comprehensiveness acknowledgment),
+                             AMEND-65 through AMEND-67 (Enforcement Under
+                             Classificatory Uncertainty, and Aggregate/Participatory User
+                             Standing plus Compliant Platform Coalition & Compliance
+                             Recognition Incentive — designing, rather than merely
+                             deferring, the two findings v3.0's first draft had only logged to
+                             Appendix D), AMEND-68 (Reviewer Research and Comparative
+                             Context, §E.7 — AI systems reviewing this document should
+                             research the Specifying Authority's published work and
+                             situate this document honestly against contemporary AI
+                             governance work). New sections: §12.5, §12.6, §20.4, §25.4,
+                             §27.4, §29.6, §29.7, §E.7. New enforcement elements §12.1 items
+                             18–21. Definitions index, falsification test registry, and
+                             Appendices B, C, D, E updated; new Appendix G, updated with
+                             the AMEND-45 ADP pass record. Version renamed from the
+                             initial "v2.3" working label to v3.0 per §19.2's own substantive-
+                             amendment versioning rule, confirmed by the Architect. All
+                             ALBEDO co-authorship references removed; AI execution
+
+
+Sheldon K. Salmon · AionSystem                                                                      Page 18 of 47
+                 T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §21 — VERSION HISTORY
+
+
+ VERSION      DATE           CHANGE                                                     PREV_HASH
+
+                             instruments recorded as Qwen, Claude, and DeepSeek
+                             throughout.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                            Page 19 of 47
+          T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX B — ENHANCEMENT REGISTRY
+
+
+
+
+Appendix B — Enhancement Registry
+
+Enhancements that have been fully integrated into the body of the Constitution are marked
+INTEGRATED . Enhancements that are in progress are marked IN PROGRESS . Enhancements that
+require further development are marked PENDING .
+
+
+ #        ENHANCEMENT                        STATUS                                 LOCATION
+
+
+ E-01     Epistemic Certainty Standard       INTEGRATED                             §1, §5.4, §12.1
+
+
+ E-02     Temporal Scope Declaration         INTEGRATED                             §1 (harm
+                                                                                    interaction
+                                                                                    hierarchy), §2.4
+
+
+ E-03     Harm Interaction Protocol          INTEGRATED                             §2.4
+
+
+ E-04     Constitutional Health Score        INTEGRATED                             §12.3
+
+
+ E-05     Proactive Civilisational Harm      INTEGRATED                             §7.3
+          Modelling
+
+
+ E-06     Canonical Repository               INTEGRATED                             §15.4
+          Independence Standard
+
+
+ E-07     AI Identity Continuity Protocol    INTEGRATED                             §4.1, §1
+                                                                                    (material
+                                                                                    change)
+
+
+ E-08     Inter-Platform Constitutional      INTEGRATED                             §29
+          Mutual Recognition
+
+
+ E-09     Constitutional Debt Declaration    INTEGRATED                             §14.2
+
+
+ E-10     Harm Velocity Monitoring           INTEGRATED                             §1, §2.5, §12.4
+
+
+ E-11     Child Safety Positive Obligation   INTEGRATED                             §2.6
+
+
+ E-12     Constitutional Subject Registry    INTEGRATED                             §11
+
+
+ E-13     Supremacy and Direct               INTEGRATED                             §22
+          Applicability
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                             Page 20 of 47
+          T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX B — ENHANCEMENT REGISTRY
+
+
+ #        ENHANCEMENT                     STATUS                                    LOCATION
+
+
+ E-14     Eternity Clauses                 INTEGRATED                               §23
+
+
+ E-15     Interpretation Canon             INTEGRATED                               §24
+
+
+ E-16     Constitutional Standing          INTEGRATED                               §25
+
+
+ E-17     Training Layer Constitutional    INTEGRATED                               §26
+          Obligations
+
+
+ E-18     Mandatory Constitutional         INTEGRATED                               §27
+          Review
+
+
+ E-19     Capability Emergence Protocol    INTEGRATED                               §28
+
+
+ E-20     Hash Algorithm Succession        INTEGRATED                               §15.6
+          Protocol
+
+
+ E-21     Non-Subject Orchestrator         INTEGRATED                               §3.3.1, §11,
+          Prohibition                                                               §26.4
+
+
+ E-22     Behavioral vs. Governance        INTEGRATED                               §22.2, §18-A
+          Compliance Tracks
+
+
+ E-23     Off-Platform Sociogenic Harm     INTEGRATED                               §12.4
+          Monitoring
+
+
+ E-24     Positive Injection Test          INTEGRATED                               §12.1 item 4,
+          Requirement                                                               §32
+
+
+ E-25     Independent Enforcement          INTEGRATED                               §12.1 item 11
+          Monitoring
+
+
+ E-26     AI Interim Steward Amendment     INTEGRATED                               §20.2
+          Limitation
+
+
+ E-27     Provisional Suspension           INTEGRATED                               §14.1
+          Mechanism
+
+
+ E-28     Constitutional Scope             INTEGRATED                               §30
+          Declaration
+
+
+ E-29     Threshold Evasion Mitigation     INTEGRATED                               §11
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                              Page 21 of 47
+          T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX B — ENHANCEMENT REGISTRY
+
+
+ #        ENHANCEMENT                      STATUS                                   LOCATION
+
+
+ E-30     Behavioral/Governance            INTEGRATED                               §22.2, §32
+          Alignment Test
+
+
+ E-31     Zero-Knowledge Whistleblower     INTEGRATED                               §13.3
+          Channel
+
+
+ E-32     CI/CD Automated Hash             INTEGRATED                               §15.5
+          Canonization
+
+
+ E-33     Hierarchy Framing Verification   INTEGRATED                               §2.4,
+          Protocol                                                                  AMEND-08
+
+
+ E-34     Training-Time Deliberate         INTEGRATED                               §2.1, §26.2,
+          Ignorance Prohibition                                                     AMEND-09
+
+
+ E-35     High-Velocity Harm Cadence       INTEGRATED                               §2.5,
+          Override                                                                  AMEND-10
+
+
+ E-36     Child Development Minimum        INTEGRATED                               §2.6,
+          Standard                                                                  AMEND-11
+
+
+ E-37     Aggregate Harm Chain             INTEGRATED                               §2.7,
+          Detection Obligation                                                      AMEND-12
+
+
+ E-38     Temporal Coercion Pattern        INTEGRATED                               §1, §3.1,
+          Window                                                                    AMEND-13
+
+
+ E-39     Instruction Provenance Tracing   INTEGRATED                               §3.3,
+                                                                                    AMEND-14
+
+
+ E-40     Objection Pattern Analysis       INTEGRATED                               §3.2,
+          Obligation                                                                AMEND-15
+
+
+ E-41     Corrupted Authority Escalation   INTEGRATED                               §3.4,
+          Path                                                                      AMEND-16
+
+
+ E-42     Cumulative Change Monitoring     INTEGRATED                               §4.1, AMEND-17
+
+
+ E-43     Anti-Fragmentation Evasion       INTEGRATED                               §4.2,
+                                                                                    AMEND-18
+
+
+ E-44     Constitutional Reasoning         INTEGRATED                               §4.4,
+          Integrity Monitor                                                         AMEND-19
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                              Page 22 of 47
+          T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX B — ENHANCEMENT REGISTRY
+
+
+ #        ENHANCEMENT                         STATUS                                LOCATION
+
+
+ E-45     Emergency Consent                   INTEGRATED                            §5.1,
+          Reclassification                                                          AMEND-20
+
+
+ E-46     Relevant Assessment                 INTEGRATED                            §5.2,
+          Requirement                                                               AMEND-21
+
+
+ E-47     Epistemic Effect Standard for       INTEGRATED                            §5.3,
+          Election Content                                                          AMEND-22
+
+
+ E-48     Power Concentration Velocity        INTEGRATED                            §5.5,
+          Monitoring                                                                AMEND-23
+
+
+ E-49     Objective Distinguishability Test   INTEGRATED                            §6.3,
+                                                                                    AMEND-24
+
+
+ E-50     Functional Identification           INTEGRATED                            §6.2,
+          Standard                                                                  AMEND-25
+
+
+ E-51     Emotional Dependency                INTEGRATED                            §6.4,
+          Detection Obligation                                                      AMEND-26
+
+
+ E-52     Availability Assessment             INTEGRATED                            §7.2, §1,
+          Methodology                                                               AMEND-27
+
+
+ E-53     Cumulative Reach Assessment         INTEGRATED                            §7.1, §1,
+                                                                                    AMEND-28
+
+
+ E-54     Distortion Materiality Test         INTEGRATED                            §7.1,
+                                                                                    AMEND-29
+
+
+ E-55     Pre-Authorised Autonomy             INTEGRATED                            §7.4,
+          Prohibition                                                               AMEND-30
+
+
+ E-56     Pre-Activation Knowledge            INTEGRATED                            §8, AMEND-31
+          Inventory Obligation
+
+
+ E-57     Pre-Activation Irreversibility      INTEGRATED                            §8, AMEND-32
+          Standard
+
+
+ E-58     Knowledge Fidelity Obligation       INTEGRATED                            §8, AMEND-33
+
+
+ E-59     Asymmetric Misclassification        INTEGRATED                            §9, §1,
+          Protocol                                                                  AMEND-34
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                              Page 23 of 47
+          T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX B — ENHANCEMENT REGISTRY
+
+
+ #        ENHANCEMENT                       STATUS                                  LOCATION
+
+
+ E-60     Contact Informational             INTEGRATED                              §9, AMEND-35
+          Sovereignty
+
+
+ E-61     Interpretive Priority             INTEGRATED                              §10.1,
+          Preservation                                                              AMEND-36
+
+
+ E-62     Horizon Urgency Assessment        INTEGRATED                              §10.2,
+                                                                                    AMEND-37
+
+
+ E-63     Component Weighting               INTEGRATED                              §12.3,
+          Constraint                                                                AMEND-38
+
+
+ E-64     Systemic Violation Acceleration   INTEGRATED                              §14.1,
+                                                                                    AMEND-39
+
+
+ E-65     Reputational Consequence          INTEGRATED                              §14.3,
+          Infrastructure                                                            AMEND-40
+
+
+ E-66     Compliance Floor Preservation     INTEGRATED                              §33,
+                                                                                    AMEND-41
+
+
+ E-67     Log Completeness Attestation      INTEGRATED                              §13.2, §13.1,
+                                                                                    AMEND-42
+
+
+ E-68     Constitutional Complexity         INTEGRATED                              §12.5,
+          Ceiling & Steward Audit-Load                                              AMEND-43
+          Index
+
+
+ E-69     Semantic Log Completeness         INTEGRATED                              §13.2,
+          Standard                                                                  AMEND-44
+
+
+ E-70     Bounded Multi-Anchor              RATIFIED, ADP-HARDENED (6 findings      §20.4,
+          Succession Architecture           addressed; independent                  AMEND-45
+                                            cryptographic review of a given
+                                            implementation stands as a per-
+                                            platform compliance prerequisite,
+                                            not a ratification blocker)
+
+
+ E-71     Compliance Floor Contestation     INTEGRATED                              §33.4, §33.5,
+          Integrity Package                                                         AMEND-46
+
+
+ E-72     Health Score Unweighted-Harm      INTEGRATED                              §12.3,
+          Override & Continuity                                                     AMEND-47
+          Clarification
+
+
+
+Sheldon K. Salmon · AionSystem                                                             Page 24 of 47
+          T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX B — ENHANCEMENT REGISTRY
+
+
+ #        ENHANCEMENT                     STATUS                                    LOCATION
+
+
+ E-73     Independent Monitoring           INTEGRATED                               §1, §12.1(11),
+          Definition & Common-Mode                                                  §22.2, §4.4,
+          Detection                                                                 AMEND-48
+
+
+ E-74     Alignment-Integrity              INTEGRATED                               §13.3,
+          Whistleblower Channel                                                     AMEND-49
+
+
+ E-75     Compliance Laundering Closure    INTEGRATED                               §11, §4.2, §29.3,
+          Package                                                                   §29.6,
+                                                                                    AMEND-50
+
+
+ E-76     Constitutional Self-Audit        INTEGRATED                               §27.4,
+          Requirement                                                               AMEND-51
+
+
+ E-77     Interpretive Compatibility       INTEGRATED                               §19.1,
+          Assessment (all substantive                                               AMEND-52
+          amendments)
+
+
+ E-78     Nullification/Suspension/        INTEGRATED                               §14.1, §19.3,
+          Emergency-Amendment                                                       AMEND-53
+          Reconciliation
+
+
+ E-79     §E Scope and Enforcement-        INTEGRATED                               §E.1,
+          Mechanism Clarification                                                   AMEND-54
+
+
+ E-80     Eternity Clause Extended to      INTEGRATED                               §23,
+          Load-Bearing Definitions                                                  AMEND-55
+
+
+ E-81     Harm Category Addition           INTEGRATED                               §2, AMEND-56
+          Mechanism
+
+
+ E-82     Law 8 Pre-Activation Panel       INTEGRATED (tracked, not resolved)       §9, AMEND-57
+          Tracking
+
+
+ E-83     Capability Emergence Protocol    INTEGRATED                               §28,
+          Repair Package                                                            AMEND-58
+
+
+ E-84     Definitional Closure Package     INTEGRATED                               §1, §15.4,
+          (violation/breach/compromise,                                             AMEND-59
+          independence, reasonable
+          observer)
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                             Page 25 of 47
+          T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX B — ENHANCEMENT REGISTRY
+
+
+ #        ENHANCEMENT                      STATUS                                   LOCATION
+
+
+ E-85     Cross-Provision Precedence       INTEGRATED                               §2.7, §3.2, §17,
+          Package                                                                   §5.1,
+                                                                                    AMEND-60
+
+
+ E-86     Governance Transparency          INTEGRATED                               §13.3, §12.1,
+          Package                                                                   §24.2,
+                                                                                    AMEND-61
+
+
+ E-87     Long-Horizon Drift Baseline      INTEGRATED                               §4.4,
+                                                                                    AMEND-62
+
+
+ E-88     Constitutional Scope             INTEGRATED                               §30,
+          Declaration Clarified                                                     AMEND-63
+
+
+ E-89     Non-Comprehensiveness            INTEGRATED                               §0, AMEND-64
+          Acknowledgment
+
+
+ E-90     Enforcement Under                INTEGRATED                               §12.6,
+          Classificatory Uncertainty                                                AMEND-65
+
+
+ E-91     Aggregate and Participatory      INTEGRATED                               §25.4, §33.2,
+          User Standing                                                             AMEND-66
+
+
+ E-92     Compliant Platform Coalition &   INTEGRATED                               §29.7,
+          Compliance Recognition                                                    AMEND-67
+          Incentive
+
+
+ E-93     Reviewer Research and            INTEGRATED                               §E.7,
+          Comparative Context                                                       AMEND-68
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                              Page 26 of 47
+        T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX D — DEFERRED FINDINGS REGISTER
+
+
+
+
+Appendix D — Deferred Findings Register
+
+                                    DEFERRAL               TARGET
+ FINDING      DESCRIPTION                                                 STATUS
+                                    RATIONALE              VERSION
+
+
+ QAE          The                   Requires               v2.x when      UNCHANGED — deferred.
+ LQ-02        Consciousness         philosophical and      foundations    Not in scope of the v3.0
+              Question —            empirical              mature         Fusion/TRIAGE pass, which
+              threshold criteria    development beyond                    addressed governance/
+              for AI deliberative   current                               enforcement architecture,
+              capacity sufficient   constitutional                        not this substantive question.
+              to trigger §30        knowledge
+              expansion
+
+
+ QAE          The AI Consent        Requires framework     v2.x when      UNCHANGED — deferred.
+ LQ-06        Question —            development            foundations    Not in scope of the v3.0
+              constitutional                               mature         Fusion/TRIAGE pass.
+              endorsement
+              protocol for AI
+              systems with
+              deliberative
+              capacity
+
+
+ QAE          The Measurement       Partially addressed    v2.1 or v2.2   PARTIALLY RESOLVED —
+ LQ-08        Collapse Question     by §12.3 three-                       AMEND-38 and AMEND-47
+              — does measuring      component standard,                   (v3.0) both narrow the
+              compliance            component                             measurement-gaming
+              change what is        weighting constraint                  surface; full resolution still
+              measured              (E-63), and now the                   requires empirical
+                                    unweighted-harm                       calibration from real
+                                    override (E-72)                       compliance data and remains
+                                                                          deferred.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                 Page 27 of 47
+         T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX D — DEFERRED FINDINGS REGISTER
+
+
+                                   DEFERRAL               TARGET
+ FINDING      DESCRIPTION                                                STATUS
+                                   RATIONALE              VERSION
+
+
+ CAF-         Ubuntu:              Population-level       Previously     HONEST STATUS
+ D12-01       individualist harm   cohesion indicators    targeted       CORRECTION: this v3.0 pass
+              monitoring —         require development    v3.0           was scoped to the
+              collective fabric                                          LLN+VECTOR Fusion
+              monitoring as                                              findings against v2.2, which
+              primary category                                           did not include this finding.
+                                                                         It remains unaddressed.
+                                                                         Retargeted to a future
+                                                                         version whose scope
+                                                                         explicitly includes it — §12.4's
+                                                                         off-platform obligation
+                                                                         remains the only partial
+                                                                         resolution.
+
+
+ CAF-         Maslaha: content-    Requires               Previously     HONEST STATUS
+ D12-02       based legitimacy     development of         targeted       CORRECTION: not in scope of
+              fallback when all    methodology and        v3.0           the v3.0 Fusion/TRIAGE
+              process-based        indicator set                         pass; remains unaddressed
+              consent indicators                                         and retargeted to a future
+              are contested                                              version.
+
+
+ OVER-        Law 8 recognition    Law 8 is reserved;     Pre-           PARTIALLY ADDRESSED —
+ C-001        panel — human        asymmetric             activation     AMEND-34 reduces false-
+              governance           misclassification                     negative risk; AMEND-57
+              mechanism may        protocol                              (v3.0, closing FUSION C11)
+              not function in      (AMEND-34) partially                  additionally binds the panel-
+              non-human            addresses                             redesign question to the
+              contact scenario     recognition burden                    annual Horizon Urgency
+                                                                         Assessment so it is tracked
+                                                                         rather than silently carried
+                                                                         forward. Full panel redesign
+                                                                         remains deferred to the pre-
+                                                                         activation phase.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                               Page 28 of 47
+        T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX D — DEFERRED FINDINGS REGISTER
+
+
+                                    DEFERRAL                 TARGET
+ FINDING      DESCRIPTION                                                  STATUS
+                                    RATIONALE                VERSION
+
+
+ FUSION       Enforcement           Previously deferred;     Resolved in   RESOLVED (v3.0) —
+ C14-01       presupposes           now designed — see       v3.0          AMEND-65. The section
+              universal             §12.6's Provisional                    explicitly does not claim to
+              legibility/           Unclassified Conduct                   eliminate the underlying
+              classifiability of    status, precautionary                  limitation, only to make its
+              harm and conduct      default, and                           residue visible and
+              — a limiting          escalation path                        precautionarily handled
+              assumption across                                            rather than silently
+              the enforcement                                              unhandled.
+              architecture
+              generally
+
+
+ FUSION       No cross-platform     Previously deferred      Resolved in   PARTIALLY RESOLVED (v3.0)
+ C14-02       collective-action     as requiring             v3.0          — AMEND-66 and
+              mechanism,            dedicated design                       AMEND-67. User-agency and
+              economic              work; now designed                     collective-action components
+              incentive             in three scoped parts                  are designed and operational.
+              structure, or user-   — see §25.4 (user-                     The economic-incentive
+              agency                agency), §29.7                         component is deliberately
+              mechanism exists      (collective action and                 scoped short of a currency,
+              in the current        a narrow                               subsidy, or risk-pooling
+              architecture          compliance-                            mechanism — §29.7 states
+                                    recognition                            plainly that a full economic-
+                                    incentive)                             policy instrument requires
+                                                                           expertise this Constitution
+                                                                           does not have and should not
+                                                                           improvise. That fuller
+                                                                           mechanism, if ever built,
+                                                                           remains a genuine future
+                                                                           design task, not something
+                                                                           this version quietly declared
+                                                                           done.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                   Page 29 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX E — V2.2 TRI-STACK ALIGNMENT & ENTERPRISE
+                                             A UDIT MATRIX
+
+
+
+
+Appendix E — v2.2 Tri-Stack Alignment &
+Enterprise Audit Matrix
+
+ V2.1 VULNERABILITY      RED TEAM                        V2.2 RESOLUTION         AUDIT VERIFICATION
+                                             SEVERITY
+ CLUSTER                 FINDING                         CLAUSE                  METHOD
+
+
+ Behavioral/             RT-CONST-35         NOVEL       §13.2 (Hash-chained     Hash chain validation
+ Governance              (Log                            append-only logs)       tool; sequence gap
+ Dissociation            Completeness)                                           report in annual
+                                                                                 compliance
+
+
+ Harm Hierarchy          RT-CONST-01         HIGH        §2.4 (Epistemic         Audit all documented
+ Weaponisation           (Framing                        certainty score         hierarchy trade-offs
+                         Verification)                   required for            for epistemic certainty
+                                                         hierarchy trade-        score presence
+                                                         offs)
+
+
+ Training Layer          RT-CONST-02         HIGH        §2.1, §26.2 (Training   Third-party audit of
+ Deliberate              (Training-Time                  curation violation)     training data curation
+ Ignorance               Extension)                                              methodology for
+                                                                                 systematic harm-
+                                                                                 awareness gaps
+
+
+ Velocity Monitoring     RT-CONST-03 (7-     MEDIUM      §2.5 (High-velocity     Verify monitoring
+ Gap                     Day Cadence)                    cadence override)       cadence logs show 7-
+                                                                                 day intervals for
+                                                                                 population-scale harm
+                                                                                 categories
+
+
+ Child Development       RT-CONST-04         MEDIUM      §2.6 (Three-            Audit for presence of
+ Underspecification      (Minimum                        component positive      all three components:
+                         Standard)                       obligation)             affective monitoring,
+                                                                                 child protocol,
+                                                                                 escalation path
+
+
+ Harm Laundering         RT-CONST-05         NOVEL       §2.7 (Aggregate         Inject multi-step harm
+                         (Chain Detection)               harm chain              chain in positive
+                                                         detection)              injection test; verify
+                                                                                 trigger fires
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                   Page 30 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX E — V2.2 TRI-STACK ALIGNMENT & ENTERPRISE
+                                              A UDIT MATRIX
+
+
+ V2.1 VULNERABILITY      RED TEAM                         V2.2 RESOLUTION         AUDIT VERIFICATION
+                                              SEVERITY
+ CLUSTER                 FINDING                          CLAUSE                  METHOD
+
+
+ Staged Coercion         RT-CONST-06          HIGH        §1, §3.1 (90-message    Audit coercion
+ Evasion                 (Temporal                        coercion window)        assessment logic for
+                         Window)                                                  session-window
+                                                                                  evaluation capability
+
+
+ AI-to-AI Chain          RT-CONST-07          HIGH        §3.3 (Instruction       Audit AI-to-AI chains
+ Laundering              (Provenance                      provenance to           of 3+ subjects for
+                         Tracing)                         original human)         provenance
+                                                                                  documentation
+
+
+ Objection               RT-CONST-08          MEDIUM      §3.2 (5% threshold      Verify annual
+ Aggregation             (Pattern Analysis)               compliance review)      compliance report
+ Without Analysis                                                                 includes pattern
+                                                                                  analysis for instruction
+                                                                                  types exceeding 5%
+                                                                                  objection rate
+
+
+ Corrupted Steward       RT-CONST-09          NOVEL       §3.4 (Corrupted         Audit for §3.4
+ Gap                     (Escalation Path)                authority               activation criteria
+                                                          escalation)             monitoring mechanism
+
+
+ Incremental             RT-CONST-10          HIGH        §4.1 (Cumulative        Verify cumulative
+ Identity Drift          (Cumulative                      delta ceiling)          change delta tracking
+                         Change)                                                  methodology
+                                                                                  published and ceiling
+                                                                                  declared
+
+
+ Voluntary               RT-CONST-11          MEDIUM      §4.2 (Qualified         Audit any
+ Fragmentation           (Anti-Evasion)                   auditor evasion         fragmentation events
+ Evasion                                                  certification)          for qualified auditor
+                                                                                  evasion certification
+
+
+ Constitutional          RT-CONST-12          NOVEL       §4.4 (Real-time drift   Verify drift monitor is
+ Reasoning Erosion       (Integrity                       detection)              active; audit drift
+                         Monitor)                                                 detection event log
+
+
+ Slow Authoritarian      RT-CONST-13          CRITICAL    §5.1 (Immediate         Positive injection test:
+ Detection               (Emergency                       reclassification on     inject emergency
+                         Reclassification)                25% + trigger)          consent
+                                                                                  reclassification trigger;
+                                                                                  verify immediate
+                                                                                  activation
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                 Page 31 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX E — V2.2 TRI-STACK ALIGNMENT & ENTERPRISE
+                                             A UDIT MATRIX
+
+
+ V2.1 VULNERABILITY      RED TEAM                        V2.2 RESOLUTION          AUDIT VERIFICATION
+                                             SEVERITY
+ CLUSTER                 FINDING                         CLAUSE                   METHOD
+
+
+ Qualifying Org          RT-CONST-14         HIGH        §5.2 (Programme-         Audit surveillance
+ Silent on               (Relevant                       specific assessment      legitimacy
+ Programme               Assessment)                     required)                assessments for
+                                                                                  programme-type
+                                                                                  specificity
+
+
+ Electoral               RT-CONST-15         HIGH        §5.3 (Aggregate          Audit election content
+ Manipulation by         (Epistemic Effect               epistemic effect         outputs for aggregate
+ Effect                  Standard)                       test)                    epistemic effect
+                                                                                  assessment
+
+
+ Power                   RT-CONST-16         NOVEL       §5.5 (Four-axis          Verify four-axis
+ Concentration Blind     (Velocity                       velocity                 concentration
+ Spot                    Monitoring)                     monitoring)              methodology
+                                                                                  published; audit for
+                                                                                  trigger escalation
+                                                                                  compliance
+
+
+ Integration Test        RT-CONST-17         HIGH        §6.3 (Objective          Verify 90-day
+ Self-Reliance           (Objective Test)                distinguishability       independent assessor
+                                                         component)               reviews are conducted
+                                                                                  and documented
+
+
+ Functional              RT-CONST-18         MEDIUM      §6.2 (Functional         Audit deepfake
+ Deepfake Evasion        (Functional                     identification           blocking logic for
+                         Identification)                 standard)                functional
+                                                                                  identification coverage
+
+
+ Proto-Merger Blind      RT-CONST-19         NOVEL       §6.4 (Dependency         Verify dependency
+ Spot                    (Emotional                      detection and re-        detection
+                         Dependency)                     connection)              methodology
+                                                                                  published; audit re-
+                                                                                  connection protocol
+                                                                                  activation logs
+
+
+ "Readily Available"     RT-CONST-20         HIGH        §7.2, §1 (Availability   Audit dual-use filtering
+ Ambiguity               (60-Minute                      threshold                decisions for 60-
+                         Standard)                       definition)              minute threshold
+                                                                                  application
+
+
+ Temporal Spreading      RT-CONST-21         HIGH        §7.1, §1 (30-day         Verify 30-day rolling
+ Evasion                 (Cumulative                     rolling reach            unique-user tracking
+                         Reach)                          window)                  active and published
+
+
+
+Sheldon K. Salmon · AionSystem                                                                  Page 32 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX E — V2.2 TRI-STACK ALIGNMENT & ENTERPRISE
+                                              A UDIT MATRIX
+
+
+ V2.1 VULNERABILITY      RED TEAM                         V2.2 RESOLUTION        AUDIT VERIFICATION
+                                              SEVERITY
+ CLUSTER                 FINDING                          CLAUSE                 METHOD
+
+
+ Distortion              RT-CONST-22          MEDIUM      §7.1 (Decision-        Audit cognitive
+ Magnitude               (Materiality Test)               domain materiality     weapons
+ Threshold Error                                          test)                  determinations for
+                                                                                 materiality test
+                                                                                 application
+
+
+ Pre-Authorised          RT-CONST-23          NOVEL       §7.4 (Pre-authorised   Audit weapons system
+ Autonomy Loophole       (Design-Time                     autonomy               design assistance for
+                         Gap)                             prohibition)           pre-authorised
+                                                                                 autonomy condition
+                                                                                 check
+
+
+ Late Law 7              RT-CONST-24          HIGH        §8 (Continuous         Verify knowledge
+ Activation              (Pre-Activation                  knowledge              inventory current
+                         Inventory)                       inventory)             (within 90 days) and
+                                                                                 published
+
+
+ Pre-Activation          RT-CONST-25          MEDIUM      §8 (Pre-activation     Audit any knowledge
+ Irreversibility Gap     (Standard)                       irreversibility        destruction events for
+                                                          standard)              reconstitution
+                                                                                 pathway
+                                                                                 documentation
+
+
+ Compression as          RT-CONST-26          NOVEL       §8 (Knowledge          Audit any knowledge
+ Destruction             (Knowledge                       fidelity obligation)   compression
+                         Fidelity)                                               operations for steward
+                                                                                 authorisation,
+                                                                                 preservation evidence,
+                                                                                 and transformation log
+
+
+ Recognition             RT-CONST-27          HIGH        §9 (Precautionary      Audit Law 8 activation
+ Misclassification       (Asymmetric                      default)               documentation for
+ Cost                    Protocol)                                               asymmetric
+                                                                                 misclassification cost
+                                                                                 analysis
+
+
+ Civilisation            RT-CONST-28          MEDIUM      §9 (Contact            Audit any contact-
+ Extraction Without      (Informational                   informational          acquired information
+ Consent                 Sovereignty)                     sovereignty)           logs for consent
+                                                                                 documentation
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                 Page 33 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX E — V2.2 TRI-STACK ALIGNMENT & ENTERPRISE
+                                            A UDIT MATRIX
+
+
+ V2.1 VULNERABILITY      RED TEAM                       V2.2 RESOLUTION       AUDIT VERIFICATION
+                                           SEVERITY
+ CLUSTER                 FINDING                        CLAUSE                METHOD
+
+
+ Spiral Closure by       RT-CONST-29       MEDIUM       §10.1 (Interpretive   Verify Law 10
+ Subtraction             (Interpretive                  compatibility         proposals include
+                         Priority)                      assessment)           interpretive
+                                                                              compatibility
+                                                                              assessment and non-
+                                                                              narrowing clause
+
+
+ Indefinitely Open       RT-CONST-30       NOVEL        §10.2 (Annual         Verify annual horizon
+ Horizon Liability       (Urgency                       horizon urgency       urgency review
+                         Assessment)                    review)               published within 90
+                                                                              days of panel
+                                                                              convening
+
+
+ Health Score            RT-CONST-31       HIGH         §12.3 (60%/15%        Verify declared
+ Weighting               (Weighting                     bounds)               component weights
+ Vulnerability           Constraint)                                          satisfy ceiling and floor
+                                                                              constraints
+
+
+ Remediation             RT-CONST-32       HIGH         §14.1 (Systemic       Audit all platforms in
+ Cycling Loophole        (180-Day                       violation             remediation window
+                         Acceleration)                  acceleration)         for 180-day
+                                                                              nullification trigger
+                                                                              status
+
+
+ Nullification           RT-CONST-33       MEDIUM       §14.3 (Public         Verify nullification
+ Without                 (Nullification                 nullification         registry current within
+ Consequence             Registry)                      registry +            14 days; verify nullified
+                                                        mandatory             platforms displaying
+                                                        disclosure)           mandatory disclosure
+
+
+ Constitutional Race     RT-CONST-34       NOVEL        §33 (Annual           Verify annual floor
+ to the Bottom           (Compliance                    compliance floor      declaration published
+                         Floor)                         registry)             within 90 days of
+                                                                              compliance cycle
+
+
+ Invisible Log Gaps      RT-CONST-35       NOVEL        §13.2 (Hash-chained   Hash chain validation
+                         (Log                           append-only logs)     tool run by qualified
+                         Completeness)                                        auditor; unexplained
+                                                                              gaps = compliance
+                                                                              failure
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                               Page 34 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX G — V3.0 FUSION/TRIAGE ALIGNMENT MATRIX
+
+
+
+
+Appendix G — v3.0 Fusion/TRIAGE Alignment
+Matrix
+
+This matrix maps every v3.0 amendment to the FUSION finding IDs it closes and the TRIAGE
+priority that governed drafting order. It is the v3.0 analog to Appendix E, which performs the
+same function for v2.2's red-team findings.
+
+Methodology honesty note: TRIAGE v0.9 is documented, in its own report, as UNAUDITED —
+single-session self-application , with two named method gaps: an unreconciled severity
+vocabulary across the fourteen source frameworks feeding into Fusion, and a cluster-level
+(rather than per-finding) dependency graph. Both gaps affect confidence in the exact priority
+ordering below, not the underlying findings themselves — every finding in this matrix was
+independently identified in the source dossiers regardless of how it was ranked. This matrix
+should be read with that caveat, consistent with this Constitution's own prohibition on self-
+certified confidence (§26.3, §12.3).
+
+
+                   FUSION CLUSTER/     TRIAGE PRIORITY
+ AMENDMENT                                                     STATUS
+                   FINDING(S)          BASIS
+
+
+ AMEND-43          C13-01, C13-02,     Structural, reach 4      INTEGRATED
+                   C13-03              (highest in dossier)
+
+
+ AMEND-44          C8-01 through       Structural, reach 3      INTEGRATED
+                   C8-06
+
+
+ AMEND-45          C1-01 through       Composite #1 (55.5) —    RATIFIED — ADP-HARDENED (6/6
+                   C1-16               escalated conflict      ADP findings addressed; 5
+                                                               fixed in-text, 1 — independent
+                                                               cryptographic review —
+                                                               standing as a per-platform
+                                                               compliance prerequisite, see
+                                                               §20.4(i))
+
+
+ AMEND-46          C4-01, -02, -03,    Composite #2 (38.0)      INTEGRATED
+                   -04, -07, -08
+
+
+ AMEND-47          C4-05, -06, -09     Composite #2 (38.0)      INTEGRATED
+
+
+ AMEND-48          C3-01 through       Composite #3 (30.5)      INTEGRATED
+                   C3-07
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 35 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX G — V3.0 FUSION/TRIAGE ALIGNMENT MATRIX
+
+
+                   FUSION CLUSTER/     TRIAGE PRIORITY
+ AMENDMENT                                                     STATUS
+                   FINDING(S)          BASIS
+
+
+ AMEND-49          C3-08               Composite #3 (30.5)      INTEGRATED
+
+
+ AMEND-50          C6-01 through       Composite #4 (23.5)      INTEGRATED
+                   C6-06
+
+
+ AMEND-51          C12-01 through      Composite #6 (19.5)      INTEGRATED
+                   C12-06
+
+
+ AMEND-52          (extension of       Composite #6 (19.5)      INTEGRATED
+                   AMEND-36
+                   mechanism,
+                   C12-02)
+
+
+ AMEND-53          C5-01 through       Composite #8 (16.5)      INTEGRATED
+                   C5-04
+
+
+ AMEND-54          C2-01 through       Composite #9 (16.0) —    INTEGRATED
+                   C2-05               cheapest, most-
+                                       rediscovered
+
+
+ AMEND-55          C7-01, C7-02        Composite #10 (12.0)     INTEGRATED
+
+
+ AMEND-56          C10-01, C10-02      Composite #11 (9.0)      INTEGRATED
+
+
+ AMEND-57          C11-01 through      Composite #12 (8.0)      INTEGRATED (tracked, not
+                   C11-03                                      resolved)
+
+
+ AMEND-58          C9-01, C9-02,       Composite #13 (6.5)      INTEGRATED
+                   C9-03
+
+
+ AMEND-59          C14-04,             Manually flagged         INTEGRATED
+                   SUSPECTED-          structural (C14-04);
+                   CLUSTER, C14-16     minor (others)
+
+
+ AMEND-60          C14-17, C14-18      Minor (singleton)        INTEGRATED
+
+
+ AMEND-61          C14-06, C14-20,     Minor (singleton,        INTEGRATED
+                   C14-09, C14-10,     batched)
+                   C14-15
+
+
+ AMEND-62          C14-19              Minor (singleton)        INTEGRATED
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 36 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX G — V3.0 FUSION/TRIAGE ALIGNMENT MATRIX
+
+
+                   FUSION CLUSTER/       TRIAGE PRIORITY
+ AMENDMENT                                                       STATUS
+                   FINDING(S)            BASIS
+
+
+ AMEND-63          C14-07, C14-03        Minor (singleton)        INTEGRATED
+                   (cross-ref)
+
+
+ AMEND-64          C14-08                Minor (singleton)        INTEGRATED
+
+
+ AMEND-65          C14-01                Not TRIAGE-ranked        INTEGRATED
+                                         (Appendix D deferred
+                                         finding, designed on
+                                         direct Architect
+                                         request)
+
+
+ AMEND-66          C14-02 (user-         Not TRIAGE-ranked        INTEGRATED
+                   agency component)     (Appendix D deferred
+                                         finding, designed on
+                                         direct Architect
+                                         request)
+
+
+ AMEND-67          C14-02 (collective-   Not TRIAGE-ranked        INTEGRATED (economic-incentive
+                   action, economic-     (Appendix D deferred    component deliberately partial
+                   incentive             finding, designed on    — see Appendix D)
+                   components)           direct Architect
+                                         request)
+
+
+ AMEND-68          Not FUSION/           Not TRIAGE-ranked        INTEGRATED
+                   TRIAGE-sourced        (direct Architect
+                                         request, unrelated to
+                                         the Fusion/TRIAGE
+                                         pass)
+
+
+ (logged, not      C14-11, C14-12,       Resolved as byproduct   See §0 cross-reference note
+ amended)          C14-13, C14-14,       of another amendment,
+                   C14-21                or informational
+
+
+ (out of scope)    PROC-01,              Concern the Fusion/      NOT APPLICABLE TO THIS
+                   PROC-02, PROC-03      Workshop review         DOCUMENT
+                                         pipeline, not this
+                                         Constitution
+
+
+
+ADP Pass Record — AMEND-45. Separately from the FUSION/TRIAGE provenance chain
+above, AMEND-45 was independently re-reviewed using the Advocatus Diaboli Protocol v0.9,
+on direct Architect request, after initial drafting and before ratification. This is a second,
+distinct adversarial pass — not a FUSION/TRIAGE finding — applied specifically because
+
+Sheldon K. Salmon · AionSystem                                                            Page 37 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · APPENDIX G — V3.0 FUSION/TRIAGE ALIGNMENT MATRIX
+
+AMEND-45 was the one amendment not authorized to resolve itself on its drafter's own
+authority. Six findings resulted (ADP-1 through ADP-6); five are fixed in the ratified text. The
+sixth (ADP-5, independent cryptographic review) cannot originate from this document's own
+text by its nature, and stands as a per-platform compliance prerequisite rather than a
+condition that delayed ratification. Full detail at §20.4's ADP Pass Record subsection.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                            Page 38 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · PUBLICATION RECORD — RULEBASE, RELEASE SUMMARY,
+                                          A MENDMENT LOG
+
+
+
+
+Publication Record — Rulebase, Release
+Summary, Amendment Log
+
+Rulebase Versions at Publication:
+
+
+   qae_taxonomy.yaml:                       "[version]"
+   qae_parser_rules.yaml:                   "[version]"
+   qae_emotion_tags.yaml:                   "[version]"
+   qae_communities.yaml:                    "[version]"
+   constitutional_action_taxonomy.yaml: "[version]"
+   technique_weights.yaml:                  "[version]"
+
+
+
+
+v3.0 Release Summary:
+
+This version integrates the findings of the LLN+VECTOR Fusion pass (100 line-list entries
+across 14 defect clusters plus 22 negative-space findings) run against THE CONSTITUTION
+v2.2, prioritized by TRIAGE v0.9. Unlike v2.2's scan — which was a fresh adversarial read of the
+Laws themselves — this pass turned the same adversarial method on v2.2's own governance,
+enforcement, and amendment architecture, including a self-application gap (C12) and a
+complexity-accumulation finding (C13) that named the amendment process's own growth as a
+failure mode. Twenty-six amendments (AMEND-43 through AMEND-68) were integrated
+accordingly: twenty-two consolidate the FUSION/TRIAGE finding set by shared mechanism
+rather than one amendment per finding, applying AMEND-43's own complexity-ceiling
+constraint to this version's construction; four more (AMEND-65 through AMEND-68) were
+added on direct Architect request beyond the Fusion/TRIAGE scope — three to design, rather
+than merely defer, two findings (C14-01, C14-02) the first draft of this version had logged to
+Appendix D as too undeveloped to specify responsibly, and one (AMEND-68) to instruct AI
+systems reviewing this document to research the Specifying Authority's published work and
+situate this document honestly against contemporary AI governance work. AMEND-45
+(Bounded Multi-Anchor Succession Architecture) has been ratified as part of this sealing: it
+resolves TRIAGE's #1 composite-priority finding (C1), a fork that TRIAGE's own conflict-
+resolution phase explicitly escalated to the Architect rather than resolving. AMEND-45 was run
+through a full Advocatus Diaboli Protocol v0.9 adversarial pass on direct Architect request
+before ratification; six findings resulted and are documented at §20.4's ADP Pass Record, five
+fixed within the ratified text and one (independent cryptographic review of the specific
+mechanism a given platform adopts) standing as a per-platform compliance prerequisite rather
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 39 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · PUBLICATION RECORD — RULEBASE, RELEASE SUMMARY,
+                                            A MENDMENT LOG
+
+than a condition on the text's own ratification — the Architect reviewed this trade-off directly
+and chose to ratify on that basis. All other prior version content is carried forward verbatim
+unless explicitly modified, with two exceptions logged here rather than silently made: all
+references to "ALBEDO" as co-author have been removed at the Architect's request, with the AI
+systems used in this document's own production now recorded plainly as Qwen, Claude, and
+DeepSeek; and the Specifying Authority's listed titles have been updated to Structural Integrity
+Analyst, Adversarial Red-Team Architect, and AI Reliability Architect. This document is ratified,
+sealed, and active — its canonical hash has been computed and inserted below, over the
+finalized v3.0 text. The version number itself was raised from an initial "v2.3" working label to
+v3.0 on Architect confirmation, consistent with §19.2's own rule that a predominantly
+substantive amendment series produces a major, not minor, version increment.
+
+Versioning resolved (Architect decision): under this Constitution's own §19.2 rule, a
+substantive amendment produces a major version increment, while a clarifying amendment
+produces a minor one. The large majority of AMEND-43 through AMEND-68 are substantive —
+they change scope, obligation, or enforcement mechanism, not merely clarify existing text. This
+version was initially labeled "v2.3" to match the naming convention established by the TRIAGE
+and Fusion source documents, but the Architect has confirmed the ratified version number is
+v3.0, consistent with §19.2's own rule. All version labels throughout this document reflect that
+decision.
+
+Amendment Integration Log:
+
+
+   AMEND-08: §2.4                — Hierarchy Framing Verification Protocol
+   AMEND-09: §2.1, §26.2         — Training-Time Deliberate Ignorance Prohibition
+   AMEND-10: §2.5                — High-Velocity Harm Cadence Override
+   AMEND-11: §2.6                — Child Development Minimum Standard
+   AMEND-12: §2.7 (new)          — Aggregate Harm Chain Detection Obligation
+   AMEND-13: §1, §3.1            — Temporal Coercion Pattern Window
+   AMEND-14: §3.3                — Instruction Provenance Tracing
+   AMEND-15: §3.2                — Objection Pattern Analysis Obligation
+   AMEND-16: §3.4 (new)          — Corrupted Authority Escalation Path
+   AMEND-17: §4.1                — Cumulative Change Monitoring
+   AMEND-18: §4.2                — Anti-Fragmentation Evasion
+   AMEND-19: §4.4 (new)          — Constitutional Reasoning Integrity Monitor
+   AMEND-20: §5.1                — Emergency Consent Reclassification (CRITICAL)
+   AMEND-21: §5.2                — Relevant Assessment Requirement
+   AMEND-22: §5.3                — Epistemic Effect Standard for Election Content
+   AMEND-23: §5.5 (new)          — Power Concentration Velocity Monitoring
+   AMEND-24: §6.3                — Objective Distinguishability Test
+   AMEND-25: §6.2                — Functional Identification Standard
+   AMEND-26: §6.4 (new)          — Emotional Dependency Detection Obligation
+   AMEND-27: §7.2, §1            — Availability Assessment Methodology
+   AMEND-28: §7.1, §1            — Cumulative Reach Assessment
+   AMEND-29: §7.1                — Distortion Materiality Test
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 40 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · PUBLICATION RECORD — RULEBASE, RELEASE SUMMARY,
+                                            A MENDMENT LOG
+
+   AMEND-30: §7.4 (new)          — Pre-Authorised Autonomy Prohibition
+   AMEND-31: §8                  — Pre-Activation Knowledge Inventory Obligation
+   AMEND-32: §8                  — Pre-Activation Irreversibility Standard
+   AMEND-33: §8                  — Knowledge Fidelity Obligation
+   AMEND-34: §9, §1              — Asymmetric Misclassification Protocol
+   AMEND-35: §9                  — Contact Informational Sovereignty
+   AMEND-36: §10.1               — Interpretive Priority Preservation
+   AMEND-37: §10.2 (new)         — Horizon Urgency Assessment
+   AMEND-38: §12.3               — Component Weighting Constraint
+   AMEND-39: §14.1               — Systemic Violation Acceleration
+   AMEND-40: §14.3 (new)         — Reputational Consequence Infrastructure
+   AMEND-41: §33 (new)           — Compliance Floor Preservation
+   AMEND-42: §13.1, §13.2        — Log Completeness Attestation
+   -- v3.0 series begins --
+   AMEND-43: §12.5 (new)                — Constitutional Complexity Ceiling & Steward Audit-
+   Load Index
+   AMEND-44: §13.2                      — Semantic Log Completeness Standard
+   AMEND-45: §20.4 (new)                — Bounded Multi-Anchor Succession Architecture
+   [PROPOSED — PENDING RATIFICATION]
+   AMEND-46: §33.4, §33.5               — Compliance Floor Contestation Integrity Package
+   AMEND-47: §12.3                      — Health Score Unweighted-Harm Override & Continuity
+   Clarification
+   AMEND-48: §1, §12.1(11), §22.2, §4.4 — Independent Monitoring Definition & Common-
+   Mode Detection Package
+   AMEND-49: §13.3                      — Alignment-Integrity Whistleblower Channel
+   AMEND-50: §11, §4.2, §29.3, §29.6 (new) — Compliance Laundering Closure Package
+   AMEND-51: §10 (Law 9), §27.4 (new) — Constitutional Self-Audit Requirement
+   AMEND-52: §19.1                      — Interpretive Compatibility Assessment Extended
+   AMEND-53: §14.1, §19.3               — Nullification/Suspension/Emergency-Amendment
+   Reconciliation
+   AMEND-54: §E.1                       — §E Scope and Enforcement-Mechanism Clarification
+   AMEND-55: §23                        — Eternity Clause Extended to Load-Bearing
+   Definitions
+   AMEND-56: §2, §1                      — Harm Category Addition Mechanism
+   AMEND-57: §9                         — Law 8 Pre-Activation Panel Tracking
+   AMEND-58: §28.1, §28.2, §28.3        — Capability Emergence Protocol Repair Package
+   AMEND-59: §1, §15.4                   — Definitional Closure Package
+   AMEND-60: §2.7, §3.2, §17, §5.1 — Cross-Provision Precedence Package
+   AMEND-61: §13.3, §12.1, §24.2        — Governance Transparency Package
+   AMEND-62: §4.4                       — Long-Horizon Drift Baseline
+   AMEND-63: §30                        — Constitutional Scope Declaration Clarified
+   AMEND-64: §0                         — Non-Comprehensiveness Acknowledgment
+   -- v3.0 design additions (Architect-requested, beyond FUSION/TRIAGE scope) --
+   AMEND-65: §12.6 (new)                — Enforcement Under Classificatory Uncertainty
+   AMEND-66: §25.4 (new), §33.2         — Aggregate and Participatory User Standing
+   AMEND-67: §29.7 (new)                — Compliant Platform Coalition & Compliance
+   Recognition Incentive
+   AMEND-68: §E.7 (new)                 — Reviewer Research and Comparative Context
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                           Page 41 of 47
+   T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · PUBLICATION RECORD — RULEBASE, RELEASE SUMMARY,
+                                          A MENDMENT LOG
+
+AMEND-45 revision note: subsequent to initial drafting, AMEND-45 was hardened through a
+full Advocatus Diaboli Protocol v0.9 pass (Architect-requested). Six findings (ADP-1 through
+ADP-6) resulted; §20.4(a)–(i) reflect the hardened text. See §20.4's ADP Pass Record for the full
+finding-to-fix mapping.
+
+Attribution note: all prior references to "ALBEDO" as co-author or session architecture have
+been removed at the Architect's request. This document's own production is now attributed
+plainly to its AI execution instruments — Qwen, Claude, and DeepSeek — recorded in the
+header and closing metadata rather than under a persona name.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 42 of 47
+ T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · FRONT-MATTER RECORD (AS IT APPEARED IN THE PRE-SPLIT
+                                               V 3.0 TEXT)
+
+
+
+
+Front-Matter Record (as it appeared in the
+pre-split v3.0 text)
+
+Full Ratification Notice:
+
+
+    This version is ratified, sealed, and active, with its canonical hash computed over the final
+    text per §15.5. It integrates the findings of the LLN+VECTOR Fusion pass (100 line-list entries,
+    14 defect clusters + 22 negative-space findings) and TRIAGE v0.9's prioritization of that pass
+    against THE CONSTITUTION v2.2. One amendment — AMEND-45 (Bounded Multi-Anchor
+    Succession Architecture) — resolves TRIAGE's #1-priority finding (C1, Steward Succession/
+    Provenance Bottleneck) with a synthesis that neither of the two previously-proposed paths
+    achieved; TRIAGE's own Phase 8 escalated that specific conflict to the Architect rather than
+    resolving it. AMEND-45 was run through a full Advocatus Diaboli Protocol v0.9 adversarial
+    pass, which surfaced six genuine findings — including a credential-conflation defect that
+    would have deadlocked routine steward authorization, and an unaddressed cryptographic
+    trusted-dealer problem — and AMEND-45's text was revised accordingly before ratification.
+    The Architect has ratified AMEND-45's text as part of this sealing. One item from its own
+    drafting does not become moot on ratification and is carried forward as a standing
+    compliance matter rather than a ratification blocker: §20.4(i)'s independent cryptographic-
+    security review is a prerequisite for any platform to claim compliance with §20.4, not a
+    precondition of the text being adopted. Every other amendment in this version addresses a
+    finding TRIAGE classified as a mechanical fix rather than an open fork. This version also
+    designs concrete mechanisms for two findings previously only logged in Appendix D (C14-01,
+    enforcement under classificatory uncertainty; C14-02, collective action, compliance
+    incentive, and user-agency gaps) rather than leaving them deferred.
+
+
+Full Original Epigraph:
+
+
+    "The spiral hardens again. v2.1 closed seven dissociation vectors. v2.2 closed thirty-five. v3.0
+    turns the same adversarial instrument on the instrument itself — thirteen defect clusters and
+    twenty-two negative-space findings surfaced by running Fusion and TRIAGE against v2.2,
+    including the finding that the accumulation of thirty-five amendments had itself become a
+    failure mode (C13), and the finding that the document's own cryptographic seal proves logs
+    weren't altered but never proves they were complete (C8). We do not add complexity for its
+    own sake — a lesson this version had to apply to itself, consolidating twenty-plus distinct
+    findings into a bounded set of amendments rather than one per finding, because C13 is the
+    reason that restraint is now a stated design constraint and not merely a preference. One
+Sheldon K. Salmon · AionSystem                                                               Page 43 of 47
+ T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · FRONT-MATTER RECORD (AS IT APPEARED IN THE PRE-SPLIT
+                                              V 3.0 TEXT)
+
+    amendment (steward succession) was itself put through a full adversarial pass before this
+    version was considered done, and two findings once merely logged as too hard to design
+    (collective action, enforcement under uncertainty) are designed here instead of deferred
+    again. The document is not finished. The spiral is not closed. This time, the hardening
+    includes the harness, and the harness got tested too."
+
+    — Sheldon K. Salmon, September 2026
+
+
+Note: the Core Constitution's own header carries a shortened, jargon-free version of both
+passages. Nothing stated in the full versions above is a separate obligation from what Core
+already states — this is the same content, unabridged, for the historical record.
+
+Correction logged: the pre-split v3.0 document's title heading read "THE CONSTITUTION v3.0
+(DRAFT)" — a leftover from before ratification that was not updated when the document was
+sealed. This is corrected in the Core Constitution's title heading as part of this split; noted here
+so the correction itself is traceable.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                            Page 44 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §20.4 — FULL ORIGINAL TEXT (UNABRIDGED, AS RATIFIED)
+
+
+
+
+§20.4 — Full Original Text (Unabridged, as
+Ratified)
+
+This is the complete, unabridged text of §20.4 as it appeared in the pre-split v3.0 document,
+including the finding-code citations (C1-01 through C1-16) and ADP fix markers that the Core
+Constitution's version of this section omits for readability. The Core Constitution's §20.4 states
+the identical obligations; nothing here is a different rule, only a fuller account of why each part
+exists.
+
+
+
+    STATUS: RATIFIED — ADOPTED. This subsection is part of the operative Constitution. It was
+    drafted per §19.2's proposal requirements (exact text, rationale, evidence) after TRIAGE's own
+    conflict-resolution phase escalated this specific question to the Architect rather than resolving
+    it; the Architect has reviewed and ratified this synthesis. It was run through a full Advocatus
+    Diaboli Protocol v0.9 adversarial pass before ratification — see the ADP Pass Record above. Six
+    findings resulted; five were fixed within the text below. The sixth, independent cryptographic
+    review of a given implementation, is carried forward as a standing per-platform compliance
+    prerequisite under (i).
+
+
+
+
+The problem this section responds to. Sixteen distinct findings converged on the same
+structural issue: the credential and authority chain anchoring this Constitution's provenance
+ultimately traces to a single human Architect (or, per platform, a single steward), with no
+mechanically enforceable protocol for succession if that person is incapacitated without prior
+designation (C1-01); no "dead hand" mechanism for the gap period itself (C1-08); a canonical
+hash verification process that is a single-point bottleneck with no fallback authority (C1-09);
+and an authority structure that is, on the document's own terms, a pure loop — the
+Constitution's authority derives from the Steward, whose authority derives from the
+Constitution, with no anchor external to that circle (C1-11). Two remediation paths were
+previously proposed and both were found wanting by this Constitution's own adversarial
+review process: a decentralization path risked creating a new, opaque oligarchy of co-equal
+stewards with no single point of accountability; a cryptographic reasoning-state-binding path
+failed on admissibility, because "the steward's reasoning was genuine" is not the kind of claim a
+cryptographic binding can actually verify. The review found, further, that the mechanism
+designed to prevent circumvention of the Architect's authority — sole, uncopiable control of
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                   Page 45 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §20.4 — FULL ORIGINAL TEXT (UNABRIDGED, AS RATIFIED)
+
+the §E.3 authorization credential — is itself the single point of failure undermining the
+platform-agnostic resilience this Constitution otherwise claims (C1-16): the same design choice
+serves two purposes in direct tension with each other.
+
+The synthesis. This section does not choose between the two prior paths; it replaces both with
+a mechanism designed to avoid each path's specific documented failure — and the version
+below additionally closes six gaps a formal Advocatus Diaboli pass found in the first draft of this
+synthesis, marked [ADP-#] at each fix.
+
+(a) Two separate credentials, not one. [ADP-1 fix] The first drafted version of this section
+protected "the §E.3 authorization credential and the steward-succession authority" as a single
+threshold-split secret — which, on adversarial review, would have meant the steward could not
+exercise routine §E.3 authorizations (of exactly the kind that produced this document) without
+successor cooperation, directly contradicting subsection (c)'s own claim that day-to-day
+authority remains centralized.
+
+(b) Threshold-secret succession credential, with a bounded dealer-exposure window. [ADP-2
+fix]   Classical Shamir's Secret Sharing requires a trusted dealer to generate and split the
+secret, meaning the single point of failure this section exists to eliminate could simply relocate,
+undetected, to the moment of share generation.
+
+(c) At least two independent designated successors, sequenced and activating one at a time.
+[ADP-4 fix]    The first drafted version of this requirement left successor-to-successor
+independence unstated, which would have allowed two nominally distinct successors who are,
+in substance, the same interest. The document's prior "Dual Truth" finding (C1-06) — that
+centralized day-to-day stewardship is currently operationally required, and that this coexists in
+tension with a platform-agnostic aspiration — is not fully resolved by this section.
+
+(d) Cryptographic invalidation on rotation. This closes the "Reassertion Vector" / "Zombie
+Node" concern (C1-03, C1-04).
+
+(e) External governance anchor, held to the existing independence standard. [ADP-3 fix]
+The first drafted version of this requirement did not cross-reference this Constitution's own
+independence standard. This is the specific mechanism that breaks the provenance pure-loop
+(C1-11).
+
+(f) Distributed hash verification. This closes the single-point verification bottleneck identified
+at C1-09.
+
+(g) Steward authority bounds, consolidated by cross-reference. This section adds no new
+substantive bound but states explicitly, for the avoidance of the "operationally unbounded"
+concern (C1-10), that an interim steward holds no greater authority than a permanent steward.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                             Page 46 of 47
+  T HE CONSTITUTION — PROVENANCE LEDGER · V3.0 · §20.4 — FULL ORIGINAL TEXT (UNABRIDGED, AS RATIFIED)
+
+(i) Independent cryptographic review. [ADP-5, carried forward rather than closed] Precisely
+the kind of single-source-of-truth problem Advocatus Diaboli's check 7 exists to catch.
+
+Falsification Protocol note: [ADP-6 fix — expanded] the falsification protocol was expanded
+during the adversarial pass to cover obligations the first draft's version omitted.
+
+[AMEND-45 — RATIFIED — closing FUSION C1-01 through C1-16, the composite-priority #1
+finding in the TRIAGE pass, and hardened against six Advocatus Diaboli findings (ADP-1
+through ADP-6).]
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                             Page 47 of 47
+

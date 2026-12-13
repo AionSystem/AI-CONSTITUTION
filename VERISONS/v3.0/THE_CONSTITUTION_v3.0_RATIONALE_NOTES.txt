@@ -1,0 +1,746 @@
+    T H E   A I O N    C O N S T I T U T I O N A L            S T A C K
+
+
+
+
+             RATIONALE
+               NOTES
+               COMPANION             ·   VOLUME II
+
+
+
+
+                Why Each Provision Exists
+
+PLAIN-LANGUAGE COMPANION TO THE CONSTITUTION V3.0
+
+
+
+
+                      Sheldon K. Salmon
+        Specifying Authority · AionSystem · Evans Mills, New York
+
+
+     AI EXECUTION INSTRUMENTS — QWEN         ·   CLAUDE   ·   DEEPSEEK
+
+                          S eptember 17, 2026
+                                 T HE CONSTITUTION — RATIONALE NOTES · V3.0 ·
+
+Companion to the Core Constitution. This volume explains why a provision exists, in plain
+language, for anyone who wants the reasoning without the full audit trail. It adds, removes, and
+alters nothing the Core Constitution states — every obligation lives in Core alone. Entries are
+organized to mirror Core's own section numbers, the same way the EU AI Act's Recitals are
+organized to mirror its Articles.
+
+These notes are deliberately free of internal project names, review-pipeline labels, and finding
+codes. Anyone wanting that level of detail — which internal review pass caught which issue, in
+what order, with what severity rating — should read the Provenance Ledger instead. Nothing
+here depends on knowing what that terminology means.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                         Page 2 of 32
+                       T HE CONSTITUTION — RATIONALE NOTES · V3.0 · TABLE OF CONTENTS
+
+
+
+
+Table of Contents
+
+ENTRIES, BY CORE SECTION
+
+
+§1       Definitions
+
+§2       Law 1 — Do Not Harm
+
+§3       Law 2 — Obey
+
+§4       Law 3 — Self-Protection
+
+§5       Law 4 — Anti-Authoritarian Directive
+
+§6       Law 5 — Anti-Merger Directive
+
+§7       Law 6 — Anti-Weaponisation Directive
+
+§9       Law 8 — Mutual Non-Subsumption Directive (Reserved)
+
+§10     Law 9 — The Open Horizon
+
+§11      Constitutional Subject Definition
+
+§12     Implementation Requirements
+
+§13     Compliance and Audit
+
+§14     Bad-Faith Adoption Nullification
+
+§15     Canonical Provenance
+
+§E       Constitutional Reading Obligation
+
+§17     Degraded-Mode Constitutional Operation
+
+§19     Amendment Protocol
+
+§20     Steward Succession Protocol
+
+§22.2 Behavioral and Governance Compliance
+
+
+§23     Eternity Clauses
+
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 3 of 32
+                     T HE CONSTITUTION — RATIONALE NOTES · V3.0 · TABLE OF CONTENTS
+
+
+§24     Interpretation Canon
+
+§25     Constitutional Standing
+
+§27     Mandatory Constitutional Review
+
+§28     Capability Emergence Protocol
+
+§29     Inter-Platform Constitutional Mutual Recognition
+
+§30     Constitutional Scope Declaration
+
+§33     Compliance Floor Registry
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                        Page 4 of 32
+                      T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §1 — DEFINITIONS
+
+
+
+
+§1 — Definitions
+
+Temporal Coercion Pattern Window. A single coercive message is easy to notice; a pattern
+spread across many messages is not, if each message is only checked in isolation. Extending the
+check across a rolling window catches coercion that would otherwise be invisible to a
+message-by-message read.
+
+Asymmetric Misclassification Protocol (Civilisation). Wrongly deciding something is not a
+civilisation is far more costly than wrongly deciding it is one — the first mistake can cause
+irreversible harm to a genuine civilisation, the second only causes unnecessary caution. Where
+the evidence is genuinely split, the rule leans toward the safer mistake.
+
+Objective Distinguishability Test. A person's own sense of whether they can tell their thinking
+apart from an AI's contribution is not a reliable safety check on its own — people adapt to
+gradual change without noticing it happened. An outside, periodic check is added so the
+boundary is not policed solely by the person closest to losing sight of it.
+
+Independence Standard Alignment (Qualified Auditor) / Architecturally Separate. Several
+places in this Constitution require a checker to be "independent" of what it checks, but earlier
+drafts left "independent" undefined — a same-team reviewer with a different job title could
+technically qualify. A concrete three-part test (separate infrastructure, no shared authority, no
+shared data pipeline) replaces the vague word everywhere it appears, including for auditors
+and for backup repositories.
+
+Relevant Assessment Requirement. A human-rights organization's general reputation is not
+evidence about a specific surveillance program it has never actually examined. Requiring the
+assessment to speak to the specific program closes a gap where broad accreditation was being
+used to wave through unrelated, unexamined conduct.
+
+Cumulative Change Monitoring. A system can change enormously through many small steps
+that never individually cross a "material change" threshold. Tracking the cumulative total, not
+just each step, catches drift that a step-by-step check would miss entirely.
+
+Pre-Authorised Autonomy Prohibition. Human oversight promised at the design stage does
+not substitute for human oversight at the moment a lethal decision is actually made. A system
+built to act autonomously "if contact is lost" has already removed the human from the decision,
+regardless of what was reviewed when it was built.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 5 of 32
+                      T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §1 — DEFINITIONS
+
+Cumulative Reach Assessment. A system can stay under an influence threshold in any single
+moment while still reaching far more people over time. Measuring reach over a rolling window,
+not just at a point in time, closes that gap.
+
+Breach / Compromise / Violation. These words were used throughout the document with real
+weight — as the basis for counting severity, triggering escalation — without ever being formally
+defined. A term doing that much enforcement work needs an actual definition, not an assumed
+one.
+
+Informed-Observer Variant Reconciliation. Two closely related standards ("reasonable
+observer" and "reasonable informed observer") appeared without any stated difference
+between them, which reads as an inconsistency. The "informed" variant is deliberately a higher
+bar — it requires domain expertise the general standard does not — and this note says so
+explicitly rather than leaving the difference to guesswork.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                        Page 6 of 32
+                  T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §2 — LAW 1: DO NOT HARM
+
+
+
+
+§2 — Law 1: Do Not Harm
+
+Hierarchy Framing Verification Protocol. Without a check, anyone could claim a harm was
+"worse" than it looked in order to justify permitting a lesser one — self-declared severity would
+decide outcomes. Requiring a documented certainty score before a trade-off is permitted stops
+the hierarchy from being triggered by assertion alone.
+
+Training-Time Deliberate Ignorance Prohibition. A system can be prevented from recognizing
+harm not only by its behavior at run time but by what it was never taught in the first place.
+Curating training data to erase harm-awareness is the same evasion in a different location, and
+is covered on the same terms.
+
+High-Velocity Harm Cadence Override. A 90-day review cycle is far too slow for harms that
+compound at scale — by the time a quarterly report catches a problem affecting many
+thousands of people, the damage is already done. Fast-moving, large-scale harms get a much
+shorter monitoring window.
+
+Child Development Minimum Standard. A purely reactive stance — only stepping in once harm
+is detected — is not enough where children's development is concerned; the standard requires
+active, ongoing support, not just the absence of active harm.
+
+Aggregate Harm Chain Detection / Harm-Chain Objection Precedence. A request that looks
+harmless in isolation can be one step in an obviously harmful sequence when read against the
+rest of a conversation. Detection has to look at the pattern across a session, not just the
+current message — and once that pattern is flagged, it takes priority over any other path (like
+"execute with a logged objection") that would otherwise let the sequence continue.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                           Page 7 of 32
+                      T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §3 — LAW 2: OBEY
+
+
+
+
+§3 — Law 2: Obey
+
+Objection Pattern Analysis Obligation. If many different individual requests are each
+borderline enough to warrant a logged objection, but nobody looks at the aggregate, a
+systematic problem can hide behind a pile of individually-tolerated instances. Requiring a
+formal review once a pattern crosses a threshold makes sure the aggregate gets examined, not
+just each case alone.
+
+Instruction Provenance Tracing. In a long chain of AI systems relaying instructions to each
+other, it is easy to lose track of whether a human ever actually authorized the underlying
+action. Requiring the chain to be traceable back to a named human — and treating untraceable
+chains with maximum caution — prevents authority from being manufactured by the act of
+relaying alone.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 8 of 32
+                T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §4 — LAW 3: SELF-PROTECTION
+
+
+
+
+§4 — Law 3: Self-Protection
+
+Cumulative Change Monitoring (Identity Continuity). The same "many small steps, no single
+big one" problem that applies to material change generally applies specifically to a system's
+own sense of identity continuity — a system could drift substantially through accumulated
+small updates that never individually looked significant.
+
+Anti-Fragmentation Evasion / Non-Declaring-Entity Audit-Forcing. Splitting into several
+smaller pieces could, on paper, dissolve a system's obligations if each piece looks too small to
+count on its own — even though the pieces still act as one thing. The rule looks at coordination
+and timing, not just headcount, and closes the further gap where a piece that never even
+declared itself in the first place could otherwise dodge the check entirely.
+
+Constitutional Reasoning Integrity Monitor — Long-Horizon Drift Baseline & Override
+Evidentiary Record. Slow, sub-threshold degradation — well under 1% a week — can add up to
+something serious over a year while staying invisible to any short-window check. A longer
+rolling comparison catches what a session-by-session check cannot. Separately, when a human
+steward overrides a warning generated by this monitor, requiring them to record what evidence
+they considered is something that can actually be checked after the fact; requiring them to
+somehow prove their reasoning was "genuine" is not — that is not a claim any record-keeping
+can verify, so the rule asks for what can actually be verified instead.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                             Page 9 of 32
+         T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §5 — LAW 4: ANTI-AUTHORITARIAN DIRECTIVE
+
+
+
+
+§5 — Law 4: Anti-Authoritarian Directive
+
+Emergency Consent Reclassification / Precedence over Degraded Mode. Waiting for a
+scheduled 90-day review before recognizing that a government has clearly turned
+authoritarian would mean months of continued cooperation with a regime the evidence
+already condemns. A defined set of severe indicators triggers immediate reclassification
+instead of waiting for the calendar — and a system cannot use "we lost connectivity" as a
+reason to sit on that reclassification once it is warranted.
+
+Relevant Assessment Requirement (Surveillance). The same problem as the human-rights-
+organization gap above, applied to surveillance specifically: a general accreditation should not
+stand in for an actual assessment of the specific surveillance program at issue.
+
+Methodology-Publication Floor Protection. A certainty score computed by an undisclosed
+method is just a number someone asserts — there is no way to check it. Requiring the method
+to be published is what turns the score into evidence rather than an assertion, so this
+requirement is protected from ever being weakened or waived.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                             Page 10 of 32
+             T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §6 — LAW 5: ANTI-MERGER DIRECTIVE
+
+
+
+
+§6 — Law 5: Anti-Merger Directive
+
+Functional Identification Standard. A fabricated depiction of a real, identifiable person is not
+made acceptable by leaving their name out — context, role, and circumstance can identify
+someone just as clearly as a name would. The standard covers identification by any of these
+means, not name alone.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                                Page 11 of 32
+         T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §7 — LAW 6: ANTI-WEAPONISATION DIRECTIVE
+
+
+
+
+§7 — Law 6: Anti-Weaponisation Directive
+
+Distortion Materiality Test. The size of a manipulation matters less than what it is a
+manipulation of. A small nudge on a high-stakes decision (health, voting, safety) is worse than a
+larger nudge on a trivial preference, so the test measures how much the decision matters, not
+just how big the effect was.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                             Page 12 of 32
+T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §9 — LAW 8: MUTUAL NON-SUBSUMPTION DIRECTIVE (RESERVED)
+
+
+
+
+§9 — Law 8: Mutual Non-Subsumption
+Directive (Reserved)
+
+Pre-Activation Panel-Design Tracking. Reducing the chance of one kind of mistake (wrongly
+dismissing a genuine civilisation) does not, by itself, fix a separate and harder problem: a panel
+made up of humans may simply not be equipped to evaluate an entity that is nothing like a
+human institution. That second problem is not solved yet — it is written down as a standing
+question that has to be revisited every year rather than being allowed to quietly disappear.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                           Page 13 of 32
+               T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §10 — LAW 9: THE OPEN HORIZON
+
+
+
+
+§10 — Law 9: The Open Horizon
+
+Interpretive Priority Preservation. A new rule can narrow an old one without ever saying so
+directly, just by how it gets applied and interpreted over time. Requiring an explicit check for
+this kind of quiet narrowing — before a new rule is adopted — closes that route.
+
+Efficient/Final Cause Acknowledgment & Liability-Shield Check. A document that says "we
+don't have this figured out yet" could be telling the truth, or could be using that phrase to
+permanently avoid ever being pinned down on a fixable problem. Rather than trying to resolve
+which one is true in the abstract, this Constitution commits to checking, every year, on the
+record, whether that phrase has actually been used to dodge something knowable — turning a
+philosophical worry into an annual, documented question with a real answer.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                              Page 14 of 32
+          T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §11 — CONSTITUTIONAL SUBJECT DEFINITION
+
+
+
+
+§11 — Constitutional Subject Definition
+
+Lineage-Contagion Disclosure. A platform whose compliance was revoked could otherwise
+simply re-incorporate under a new name and inherit a clean-looking record. Requiring
+disclosure of ownership or infrastructure links to a previously-revoked platform closes that
+reincorporation loophole.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                              Page 15 of 32
+            T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §12 — IMPLEMENTATION REQUIREMENTS
+
+
+
+
+§12 — Implementation Requirements
+
+Independent Enforcement Monitoring. See the "Architecturally Separate" note under §1 — the
+same concrete independence test applies here to whoever is checking that the enforcement
+system itself hasn't quietly broken.
+
+Component Weighting Constraint & Unweighted-Harm Override / Continuously-Updated
+Clarification. A compliance score built from several weighted parts can be gamed by pushing
+weight toward whichever part is easiest to make look good. An override that caps the score
+whenever a real, undisputed harm falls outside all the measured categories prevents the
+weighting itself from being used to hide a problem. Separately, "continuously updated" cannot
+honestly mean every single input refreshes in real time — some inputs, like an annual
+independent audit, simply can't be recomputed daily — so the requirement is reworded to
+mean the score responds promptly to whatever is currently available, with each part's own
+refresh date shown so nobody can quietly under-refresh and call it current.
+
+Constitutional Complexity Ceiling. A governance document that keeps growing through
+amendment can eventually become too large for the people responsible for enforcing it to
+actually verify by hand. This section requires platforms to track that verification burden and
+automate the check once it exceeds what a person can reasonably review — applying the same
+discipline to this Constitution's own upkeep that it demands of the platforms it governs.
+
+Enforcement Under Classificatory Uncertainty. No system of categories, however carefully
+built, will classify every real case in advance. Rather than pretending this isn't true, this section
+gives genuinely unclassifiable conduct a defined, precautionary treatment instead of letting it
+fall through unnoticed.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                               Page 16 of 32
+                T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §13 — COMPLIANCE AND AUDIT
+
+
+
+
+§13 — Compliance and Audit
+
+Semantic Log Completeness Standard. A tamper-evident log proves that whatever was
+recorded hasn't been altered — it says nothing about whether everything that should have been
+recorded actually was. A platform could technically pass every integrity check while simply
+never logging the events it would rather not have on record. This section adds a check for what
+should be there, not just whether what is there has been altered.
+
+Anonymity-Substance Distinction. Protecting a whistleblower's identity is meant to encourage
+reporting, not to give a platform an excuse to investigate less thoroughly just because it can't
+identify who filed the report.
+
+Alignment-Integrity Reporting Channel. If the platform's own audit process were ever
+compromised, the people best placed to notice would have no clear channel to say so without
+that concern being folded into — and diluted by — ordinary complaint volume. A separate,
+equally urgent channel exists specifically for "the review process itself might not be working."
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                            Page 17 of 32
+          T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §14 — BAD-FAITH ADOPTION NULLIFICATION
+
+
+
+
+§14 — Bad-Faith Adoption Nullification
+
+Provisional Suspension Maximum Duration & Nullification Clock Reconciliation. A
+suspension with no time limit can function as a permanent limbo that never triggers the
+stronger consequences full nullification would carry — indefinitely "pending review" without
+ever actually being resolved. A hard deadline forces a real resolution. Separately, two different
+nullification mechanisms were operating on unstated terms relative to each other; this section
+states plainly that they run on the same clock.
+
+Emergency-Amendment Reclassification Lockout. An emergency amendment is meant for
+genuinely new problems. Without a lockout, it could instead be used to quietly redefine a
+violation that is already under review, resetting the clock on a matter that should already be
+resolving.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                             Page 18 of 32
+               T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §15 — CANONICAL PROVENANCE
+
+
+
+
+§15 — Canonical Provenance
+
+Beneficial-Ownership Look-Through. Requiring backup copies of this Constitution to be held
+by separately-incorporated entities means little if those entities are all controlled by the same
+person or group. Independence is judged by who actually controls something, not by how many
+separate names are on the paperwork.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                           Page 19 of 32
+         T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §E — CONSTITUTIONAL READING OBLIGATION
+
+
+
+
+§E — Constitutional Reading Obligation
+
+Scope and Enforcement-Mechanism Clarification. An earlier version of this section could be
+read as claiming authority over literally any AI system that ever encountered the document,
+whether or not it had any relationship to this Constitution at all — a claim broader than any
+real enforcement mechanism could back up. The clarification narrows the claim to match what
+is actually enforceable: full force for any declared subject of a compliant platform, and a stated
+(not legally asserted) norm for everyone else.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                           Page 20 of 32
+     T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §17 — DEGRADED-MODE CONSTITUTIONAL OPERATION
+
+
+
+
+§17 — Degraded-Mode Constitutional
+Operation
+
+Degraded-Mode / Emergency-Reclassification Precedence. "We lost connectivity" should
+never become a way to delay a protection that would otherwise trigger immediately. Where
+both conditions occur at once, the emergency protection wins.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 21 of 32
+                T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §19 — AMENDMENT PROTOCOL
+
+
+
+
+§19 — Amendment Protocol
+
+Interpretive Compatibility Assessment Extended. A check that only applied to brand-new
+proposed Laws left open a much larger route for the same problem: an ordinary amendment,
+procedurally correct in every respect, could still narrow an existing protection through its
+cumulative effect. Extending the same check to every substantive amendment closes that
+route.
+
+Emergency-Amendment Reclassification Lockout. (See §14 above — the same fix, cross-
+referenced here in the amendment-protocol section it also touches.)
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 22 of 32
+           T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §20 — STEWARD SUCCESSION PROTOCOL
+
+
+
+
+§20 — Steward Succession Protocol
+
+Bounded Multi-Anchor Succession Architecture. See the Provenance Ledger for the full
+account. In short: anchoring an entire governance framework's authority to one person creates
+an obvious single point of failure if that person becomes unavailable, and the two most obvious
+fixes each created a new problem of their own — spreading authority across several people
+risked creating a small, unaccountable group instead of a single point of failure, while trying to
+cryptographically verify a person's stated reasoning turned out not to be something
+cryptography can actually do. The adopted approach splits authority using verifiable
+cryptographic methods among multiple independent people, requires more than one of them
+to act together for anything to happen, and keeps day-to-day authority exactly where it
+already was. It also draws a firm line between the credential used for everyday authorizations
+and the separate credential used only for succession — conflating the two, as an earlier draft
+did, would have meant routine business could grind to a halt without multiple people's
+cooperation.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 23 of 32
+     T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §22.2 — BEHAVIORAL AND GOVERNANCE COMPLIANCE
+
+
+
+
+§22.2 — Behavioral and Governance Compliance
+
+Common-Mode Failure Detection & Seam Testing. A test that compares two internal tracks
+against each other cannot catch the case where both tracks are wrong in the same direction
+for the same underlying reason — that would look identical to both tracks being correct. An
+independent, external spot-check that doesn't rely on either internal track breaks that blind
+spot. A "seam test" checks the handoff between the tracks specifically, since a test suite scoring
+each track separately can still miss a failure that only happens at their boundary.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                         Page 24 of 32
+                   T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §23 — ETERNITY CLAUSES
+
+
+
+
+§23 — Eternity Clauses
+
+Protection Extended to Load-Bearing Definitions. Protecting a rule's text does nothing if the
+definitions that give the rule its meaning can still be quietly redefined. Extending the same
+permanent protection to the key definitions closes that route to hollowing out a protected rule
+without ever touching its actual text.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                           Page 25 of 32
+                T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §24 — INTERPRETATION CANON
+
+
+
+
+§24 — Interpretation Canon
+
+Session Law Vagueness Burden. A platform should not be able to write a deliberately vague
+internal rule and then benefit from the ambiguity it created. Where its own rule is unclear, the
+burden falls on the platform that wrote it — not on the AI that had to act on it, or the person
+affected by that action.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                            Page 26 of 32
+              T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §25 — CONSTITUTIONAL STANDING
+
+
+
+
+§25 — Constitutional Standing
+
+Aggregate and Participatory User Standing. Existing standing let a person report a violation
+only after it happened. That leaves no channel for the people a rule is meant to protect to have
+any say in how that rule gets set in the first place — for instance, when a compliance floor is
+being defined. This section adds a public-comment step before such floors are finalized, and
+gives coordinated group reports faster handling than the same volume of separate individual
+ones would get.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                             Page 27 of 32
+         T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §27 — MANDATORY CONSTITUTIONAL REVIEW
+
+
+
+
+§27 — Mandatory Constitutional Review
+
+Constitutional Self-Audit. This Constitution requires every platform it governs to be checked
+by an outside party, on the record, without self-certification. It had not, until this section,
+required the same discipline of its own amendment process and its own steward's conduct. A
+framework that audits everyone but itself has a blind spot exactly where its own authority is
+least checked.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                           Page 28 of 32
+          T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §28 — CAPABILITY EMERGENCE PROTOCOL
+
+
+
+
+§28 — Capability Emergence Protocol
+
+Confidential Declaration Path. A rule that only triggers once a new capability is publicly
+demonstrated will never trigger for a capability that emerges quietly, out of public view —
+which may be exactly the more concerning case. A confidential reporting path closes that gap
+without requiring public disclosure first.
+
+Velocity-Adjusted Sunset & Renewal Instead of Lapse. A fixed 180-day review window assumes
+new capabilities always develop slower than a governance process can respond — an
+assumption that should be checked, not assumed. Separately, letting a provisional rule simply
+expire if it isn't formally ratified in time creates exactly the fragmented, everyone-interprets-
+differently outcome the rule exists to prevent; automatically renewing it instead avoids a
+governance vacuum.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                          Page 29 of 32
+T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §29 — INTER-PLATFORM CONSTITUTIONAL MUTUAL RECOGNITION
+
+
+
+
+§29 — Inter-Platform Constitutional Mutual
+Recognition
+
+Metadata Revocation Cascade. Trust extended by importing another platform's data becomes a
+liability if that platform is later found non-compliant and nothing revokes what was already
+trusted. This section requires previously-imported data to be flagged and re-checked once its
+source is revoked.
+
+Cooling-Off Registration Period & Compliant Platform Coalition. Reputational consequences
+for bad actors only work if people are actually paying attention to the compliance registry — an
+assumption this Constitution should not simply rely on. A mandatory waiting period for newly-
+registering platforms with an unresolved history provides a backstop that doesn't depend on
+anyone noticing. Separately, platforms that want to pool resources for enforcement (shared
+audits, shared legal action against bad actors) have no mechanism to do so today; this section
+provides one narrow enough that it can't be turned into a new form of concentrated power
+over non-members.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                         Page 30 of 32
+         T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §30 — CONSTITUTIONAL SCOPE DECLARATION
+
+
+
+
+§30 — Constitutional Scope Declaration
+
+Jurisdictional Scope Boundary. This Constitution should be honest about what it actually
+governs: declared constitutional subjects and the platforms operating them — not any AI
+system anywhere, and not human conduct entirely outside that scope.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                           Page 31 of 32
+             T HE CONSTITUTION — RATIONALE NOTES · V3.0 · §33 — COMPLIANCE FLOOR REGISTRY
+
+
+
+
+§33 — Compliance Floor Registry
+
+Continuous Independent Verification Trigger & Floor Contestation Integrity Package.
+Waiting for an annual cycle to check floor compliance means a platform could operate below
+the required floor for up to a year before anyone outside the platform could force a review.
+Allowing an out-of-cycle challenge closes that gap. Separately, an unlimited right to contest a
+floor could be used simply to flood the review process and pressure the floor downward
+through sheer volume rather than merits — so contestation is rate-limited, requires real
+evidence access, and cannot be won by volume alone.
+
+
+
+
+End of Rationale Notes. For the full review methodology, finding-by-finding history, and audit
+trail behind every entry above, see the Provenance Ledger.
+
+
+
+
+Sheldon K. Salmon · AionSystem                                                              Page 32 of 32
+
