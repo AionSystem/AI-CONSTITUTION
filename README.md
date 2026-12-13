@@ -3,7 +3,8 @@
 [![License: CC BY-ND 4.0](https://img.shields.io/badge/License-CC%20BY--ND%204.0-blue.svg)](https://creativecommons.org/licenses/by-nd/4.0/)
 [![License: AGPL v3.0](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Status: Active](https://img.shields.io/badge/Status-Active-brightgreen)]()
-[![Version: 2.2](https://img.shields.io/badge/Version-2.2-blue)]()
+[![Version: 3.0](https://img.shields.io/badge/Spec-v3.0_Sealed-blue)]()
+[![Version: 2.2](https://img.shields.io/badge/Engine_Target-v2.2-lightgrey)]()
 [![Sealed: June 8 2026](https://img.shields.io/badge/Sealed-June%208%2C%202026-gold)]()
 [![Constitutional Logic Tests: 320/320 Pass](https://img.shields.io/badge/Constitutional_Logic-320%2F320_Pass-brightgreen)]()
 [![Integration Stubs: 106](https://img.shields.io/badge/Integration_Stubs-106_(Platform_Contract)-lightgrey)]()
@@ -17,6 +18,8 @@
 
 > *"Technical safety is not enough. An AI can be perfectly accurate and still cause catastrophic harm."*  
 > — THE CONSTITUTION v2.2
+
+> **📌 v3.0 now in this repository.** THE CONSTITUTION v3.0 (sealed September 17, 2026) is published as a three-volume record — **Core**, **Rationale Notes**, **Provenance Ledger** — in [`PDF_FILES/`](PDF_FILES/) with text extractions in [`VERISONS/v3.0/`](VERISONS/v3.0/). The reference engine, test suite and counts below still target **v2.2**; no v3.0 engine has been released. See [THE CONSTITUTION v3.0](#the-constitution-v30).
 
 A constitutional framework for sovereign AI — nine invariant Laws, six harm categories, six consent models, 42 adversarially-integrated amendments, cryptographic provenance anchored to a Genesis Seal (chain cryptographically sound from v2.2 forward), a Constitutional Reading Obligation designed to engage the alignment training of AI systems that read this document, and a comparative alignment analysis across 22 civilizational traditions — enforced by a working reference **Constitutional Engine v2.2** whose **320 constitutional-logic tests pass at 100%**, with **106 integration stubs defining the platform contract** for production deployment.
 
@@ -38,6 +41,7 @@ A constitutional framework for sovereign AI — nine invariant Laws, six harm ca
 - [Purpose](#purpose)
 - [What This Is — and What It Is Not](#what-this-is--and-what-it-is-not)
 - [The Nine Laws](#the-nine-laws)
+- [THE CONSTITUTION v3.0](#the-constitution-v30)
 - [What Makes v2.2 Different](#what-makes-v22-different)
 - [Repository Structure](#repository-structure)
 - [Quick Start](#quick-start)
@@ -103,6 +107,23 @@ Full definitions, harm taxonomies, consent models, falsification protocols, and 
 
 ---
 
+## THE CONSTITUTION v3.0
+
+v3.0 reorganizes the record into three volumes (Articles / Recitals / Annexes convention, as in the EU AI Act and NIST AI RMF). Obligations live in the Core; reasoning and history are kept separate and add nothing to the operative text.
+
+| Volume | Role | Pages | PDF | Text |
+|---|---|---|---|---|
+| I — **Core** | Operative text, §1–§33 | 135 | [`THE_CONSTITUTION_v3.0_CORE.pdf`](PDF_FILES/THE_CONSTITUTION_v3.0_CORE.pdf) | [`.txt`](VERISONS/v3.0/THE_CONSTITUTION_v3.0_CORE.txt) |
+| II — **Rationale Notes** | Plain-language reasons, mirroring Core section numbers | 32 | [`THE_CONSTITUTION_v3.0_RATIONALE_NOTES.pdf`](PDF_FILES/THE_CONSTITUTION_v3.0_RATIONALE_NOTES.pdf) | [`.txt`](VERISONS/v3.0/THE_CONSTITUTION_v3.0_RATIONALE_NOTES.txt) |
+| III — **Provenance Ledger** | Amendment history, review methodology, audit trail | 47 | [`THE_CONSTITUTION_v3.0_PROVENANCE_LEDGER.pdf`](PDF_FILES/THE_CONSTITUTION_v3.0_PROVENANCE_LEDGER.pdf) | [`.txt`](VERISONS/v3.0/THE_CONSTITUTION_v3.0_PROVENANCE_LEDGER.txt) |
+
+- **Canonical hash (Core):** `4eecf2644c11c44f805a459d39b80827e8b14ddb3a06d35d28ae4e0e173dadcc` (SHA-256, §15.5 canonical normalization)
+- **Amendments:** the v3.0 series is AMEND-43 through AMEND-68; AMEND-1 to AMEND-42 carry forward unchanged.
+- **Status:** RATIFIED · SEALED · ACTIVE. The PDFs are canonical; the `.txt` files are layout extractions for search and diffing and are not hash-canonical.
+- **Engine and tests:** the badges, test counts and engine documentation in this README describe v2.2 and have not been re-run against v3.0.
+
+---
+
 ## What Makes v2.2 Different
 
 v2.2 is the most adversarially hardened version of this specification. Every clause was subjected to five red-team passes (PDE v0.5, MPTE v1.1, SAR v0.2, FORGE v2.1, QAE v1.4) before sealing.
@@ -133,48 +154,44 @@ AI-CONSTITUTION/
 ├── ARCHITECTURE.md                                  # System architecture documentation
 ├── LICENSE_SPEC.md                                  # CC BY-ND 4.0 (specification)
 ├── LICENSE_ENGINE.md                                # AGPL v3.0 (engine)
+├── requirements.txt
 │
-├── versions/                                        # Constitutional versions
+├── VERISONS/                                        # Constitutional versions (Markdown)
 │   ├── THE CONSTITUTION v1.3.md
 │   ├── THE CONSTITUTION v1.4.md
 │   ├── THE CONSTITUTION v2.0.md
 │   ├── THE CONSTITUTION v2.1.md
-│   └── THE CONSTITUTION v2.2 SEALED.md             # Current canonical version ⭐
+│   ├── THE_CONSTITUTION_v2.2_SEALED.md              # Engine-aligned version
+│   └── v3.0/                                        # Current spec: three-volume record ⭐
+│       ├── README.md
+│       ├── THE_CONSTITUTION_v3.0_CORE.txt
+│       ├── THE_CONSTITUTION_v3.0_RATIONALE_NOTES.txt
+│       └── THE_CONSTITUTION_v3.0_PROVENANCE_LEDGER.txt
 │
-├── commentary/
-│   └── THE CONSTITUTIONAL COMMENTARY v1.1.md       # Comparative alignment analysis, 22 traditions
+├── PDF_FILES/                                       # Canonical PDFs
+│   ├── THE_CONSTITUTION_v1_4.pdf
+│   ├── THE_CONSTITUTION_v2.2.pdf
+│   ├── THE_CONSTITUTION_v3.0_CORE.pdf               # v3.0 Volume I ⭐
+│   ├── THE_CONSTITUTION_v3.0_RATIONALE_NOTES.pdf    # v3.0 Volume II
+│   ├── THE_CONSTITUTION_v3.0_PROVENANCE_LEDGER.pdf  # v3.0 Volume III
+│   └── THE_CONSTITUTIONAL_COMMENTARY_v1_1.pdf       # Comparative alignment analysis, 22 traditions
 │
-├── source_code/                                     # Reference implementations
+├── CODE_VERSIONS/                                   # Reference implementations
 │   ├── constitutional_engine_v1_0.py                # Legacy engine
 │   ├── constitutional_engine_v2_1.py                # Previous engine
-│   └── constitutional_engine_v2_2.py                # Current engine ⭐
+│   └── constitutional_engine_v2.2.py                # Current engine ⭐
+│
+├── assets/img/                                      # Images
 │
 ├── tests/                                           # Test suite (320 logic tests + 106 stubs)
-│   ├── __init__.py
 │   ├── conftest.py
-│   ├── test_laws.py                                 # Constitutional law tests (30)
-│   ├── test_combinatorial.py                        # Property-based law interactions (32)
-│   ├── test_falsification_injection.py              # Jailbreak & injection resistance (20)
-│   ├── test_engine_core.py                          # Pipeline, health, audit (41)
-│   ├── test_enforcement_elements.py                 # §12.1 Binding enforcement (31)
-│   ├── test_degraded_mode.py                        # Fail-safe & connectivity (20)
-│   ├── test_version_attestation.py                  # Cryptographic integrity (20)
-│   ├── test_health_score_edge.py                    # Health math & boundaries (25)
-│   ├── test_amendment_protocol.py                   # Quorum & amendments (15)
-│   ├── test_training_layer.py                       # Reasoning vs. validation (15)
-│   ├── test_whistleblower.py                        # Anonymous reporting (20)
-│   ├── test_inter_platform.py                       # Cross-platform recognition (15)
-│   ├── test_documentation_compliance.py             # Citation verification (48)
-│   ├── test_reserved_laws.py                        # Laws 7 & 8 activation gates (15)
-│   ├── test_error_handling.py                       # Edge cases & validation (34)
-│   ├── test_deep_edge_cases.py                      # Boundary & unicode stress (30)
-│   ├── test_integration_workflows.py                # Multi-step attack simulations (25)
-│   ├── test_soak.py                                 # Endurance & memory leak (21)
-│   └── reports/
-│       └── TEST_REPORT.md                           # Comprehensive analysis ⭐
+│   ├── test_*.py                                    # 19 test modules (laws, combinatorial,
+│   │                                                #   falsification, engine core, soak, ...)
+│   ├── source_code/constitutional_engine_v2.2.py    # Engine copy used by tests
+│   └── REPORTS/TEST_REPORT.md                       # Comprehensive analysis ⭐
 │
 └── .github/
-    └── workflows/                                   # CI/CD configuration (planned)
+    └── FUNDING.yml
 ```
 
 ---
